@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "updated_at_utc": "2026-12-27T00:00:00Z",
+  "disclaimer": "Independent directory of free official courses. No videos or course materials are copied into the app; all links open externally on the official website or YouTube.",
+  "items": [
+    {
+      "id": "swayam-main",
+      "source": "SWAYAM",
+      "name_en": "SWAYAM Free National Courses Portal",
+      "name_hi": "SWAYAM निःशुल्क राष्ट्रीय कोर्स पोर्टल",
+      "description_en": "Ministry of Education MOOC portal with free lectures and study guides from school to PG level.",
+      "description_hi": "शिक्षा मंत्रालय का MOOC पोर्टल — कक्षा 9 से PG तक निःशुल्क व्याख्यान व अध्ययन सामग्री।",
+      "subjects": ["maths", "english", "computer", "general_studies"],
+      "exams": ["ssc", "banking", "railways"],
+      "official_url": "https://swayam.gov.in/",
+      "is_youtube": false
+    },
+    {
+      "id": "nptel-maths",
+      "source": "NPTEL",
+      "name_en": "NPTEL Free Courses (IIT & IISc)",
+      "name_hi": "NPTEL निःशुल्क कोर्स (IIT व IISc)",
+      "description_en": "Free online courses in mathematics, computer science, and humanities; certificate exam is optional.",
+      "description_hi": "गणित, कंप्यूटर और मानविकी के निःशुल्क ऑनलाइन कोर्स; प्रमाण पत्र परीक्षा वैकल्पिक है।",
+      "subjects": ["maths", "computer", "general_studies"],
+      "exams": ["ssc", "railways"],
+      "official_url": "https://nptel.ac.in/",
+      "is_youtube": false
+    },
+    {
+      "id": "skill-india-hub",
+      "source": "Skill India",
+      "name_en": "Skill India Digital Hub (SIDH)",
+      "name_hi": "स्किल इंडिया डिजिटल हब (SIDH)",
+      "description_en": "Free digital skills, office productivity, English communication, and job-readiness learning paths.",
+      "description_hi": "निःशुल्क डिजिटल कौशल, कंप्यूटर, अंग्रेज़ी संवाद और रोज़गार तैयारी कोर्स।",
+      "subjects": ["computer", "english"],
+      "exams": ["ssc", "banking", "railways"],
+      "official_url": "https://www.skillindiadigital.gov.in/",
+      "is_youtube": false
+    },
+    {
+      "id": "swayam-prabha",
+      "source": "SWAYAM Prabha",
+      "name_en": "SWAYAM Prabha Live Educational Channels",
+      "name_hi": "SWAYAM Prabha लाइव शैक्षणिक चैनल",
+      "description_en": "24x7 educational lectures covering general studies, science, maths, and competitive exam foundations.",
+      "description_hi": "सामान्य अध्ययन, विज्ञान, गणित और प्रतियोगी परीक्षा आधार के लिए 24x7 शैक्षणिक कार्यक्रम।",
+      "subjects": ["general_studies", "maths", "english"],
+      "exams": ["ssc", "railways"],
+      "official_url": "https://www.swayamprabha.gov.in/",
+      "is_youtube": false
+    },
+    {
+      "id": "cec-ugc-portal",
+      "source": "CEC-UGC",
+      "name_en": "CEC-UGC Higher Education Portal",
+      "name_hi": "CEC-UGC उच्च शिक्षा पोर्टल",
+      "description_en": "UGC inter-university portal with free undergraduate e-content in arts, polity, economy, and science.",
+      "description_hi": "कला, राजनीति, अर्थव्यवस्था और विज्ञान की निःशुल्क स्नातक अध्ययन सामग्री।",
+      "subjects": ["general_studies", "english"],
+      "exams": ["ssc", "banking"],
+      "official_url": "https://cec.nic.in/",
+      "is_youtube": false
+    },
+    {
+      "id": "yt-nptel-iit",
+      "source": "YouTube (NPTEL)",
+      "name_en": "NPTEL Official Channel (@iit)",
+      "name_hi": "NPTEL आधिकारिक चैनल (@iit)",
+      "description_en": "Official IIT/IISc YouTube playlists for maths, programming, data basics, and core subjects.",
+      "description_hi": "गणित, प्रोग्रामिंग और कंप्यूटर आधार के लिए आधिकारिक IIT/IISc YouTube प्लेलिस्ट।",
+      "subjects": ["maths", "computer", "reasoning"],
+      "exams": ["ssc", "railways"],
+      "official_url": "https://www.youtube.com/@iit",
+      "is_youtube": true
+    },
+    {
+      "id": "yt-nptel-noc",
+      "source": "YouTube (NPTEL-NOC)",
+      "name_en": "NPTEL-NOC IIT Madras Channel",
+      "name_hi": "NPTEL-NOC IIT मद्रास चैनल",
+      "description_en": "Structured IIT Madras NPTEL course playlists for quantitative aptitude, CS, and English.",
+      "description_hi": "मात्रात्मक गणित, कंप्यूटर साइंस और अंग्रेज़ी के लिए IIT मद्रास प्लेलिस्ट।",
+      "subjects": ["maths", "computer", "english"],
+      "exams": ["ssc", "banking", "railways"],
+      "official_url": "https://www.youtube.com/@nptel-nociitm9240",
+      "is_youtube": true
+    },
+    {
+      "id": "yt-cec-ugc",
+      "source": "YouTube (CEC-UGC)",
+      "name_en": "CEC-UGC Official Channel (@cecgurukul)",
+      "name_hi": "CEC-UGC आधिकारिक चैनल (@cecgurukul)",
+      "description_en": "Free UGC video lectures for history, Indian polity, geography, economics, and general English.",
+      "description_hi": "इतिहास, राजव्यवस्था, भूगोल, अर्थशास्त्र और सामान्य अंग्रेज़ी के निःशुल्क व्याख्यान।",
+      "subjects": ["general_studies", "english", "reasoning"],
+      "exams": ["ssc", "banking", "railways"],
+      "official_url": "https://www.youtube.com/@cecgurukul",
+      "is_youtube": true
+    },
+    {
+      "id": "yt-msde-skill",
+      "source": "YouTube (Skill India)",
+      "name_en": "MSDE Skill India Official Channel",
+      "name_hi": "MSDE स्किल इंडिया आधिकारिक चैनल",
+      "description_en": "Official skill development guidance, digital literacy videos, and vocational training overviews.",
+      "description_hi": "आधिकारिक कौशल विकास मार्गदर्शन, डिजिटल साक्षरता और व्यावसायिक प्रशिक्षण वीडियो।",
+      "subjects": ["computer", "english"],
+      "exams": ["railways", "ssc"],
+      "official_url": "https://www.youtube.com/@MSDESkillIndia",
+      "is_youtube": true
+    },
+    {
+      "id": "swayam-reasoning-aptitude",
+      "source": "SWAYAM",
+      "name_en": "SWAYAM Quantitative & Reasoning Search",
+      "name_hi": "SWAYAM गणित व रीज़निंग कोर्स खोज",
+      "description_en": "Browse active free SWAYAM courses in quantitative aptitude, statistics, and logical reasoning.",
+      "description_hi": "गणित, सांख्यिकी और तार्किक रीज़निंग के चालू निःशुल्क SWAYAM कोर्स देखें।",
+      "subjects": ["maths", "reasoning"],
+      "exams": ["ssc", "banking", "railways"],
+      "official_url": "https://swayam.gov.in/explorer?searchText=aptitude",
+      "is_youtube": false
+    },
+    {
+      "id": "swayam-english",
+      "source": "SWAYAM",
+      "name_en": "SWAYAM English Grammar & Communication",
+      "name_hi": "SWAYAM अंग्रेज़ी व्याकरण और संवाद",
+      "description_en": "Free courses for grammar, reading comprehension, and workplace English communication.",
+      "description_hi": "अंग्रेज़ी व्याकरण, रीडिंग कॉम्प्रिहेंशन और संवाद कौशल के निःशुल्क कोर्स।",
+      "subjects": ["english"],
+      "exams": ["ssc", "banking"],
+      "official_url": "https://swayam.gov.in/explorer?searchText=english",
+      "is_youtube": false
+    },
+    {
+      "id": "swayam-computer",
+      "source": "SWAYAM",
+      "name_en": "SWAYAM Computer Basics & IT",
+      "name_hi": "SWAYAM कंप्यूटर बेसिक्स और IT",
+      "description_en": "Free beginner courses covering computer fundamentals, office tools, and internet basics.",
+      "description_hi": "कंप्यूटर आधार, ऑफिस टूल्स और इंटरनेट की जानकारी के निःशुल्क शुरुआती कोर्स।",
+      "subjects": ["computer"],
+      "exams": ["ssc", "banking", "railways"],
+      "official_url": "https://swayam.gov.in/explorer?searchText=computer",
+      "is_youtube": false
+    }
+  ]
+}

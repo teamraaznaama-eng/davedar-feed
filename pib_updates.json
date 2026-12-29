@@ -1,0 +1,171 @@
+{
+  "disclaimer": "Independent app feed — not a government app. Reproduced accurately from official PIB RSS with source credit.",
+  "credit": "Press Information Bureau (PIB), Government of India",
+  "source_url": "https://pib.gov.in/",
+  "feed_url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+  "generated_at_utc": "2026-12-29T19:34:23Z",
+  "total_items": 20,
+  "scheme_items_count": 4,
+  "items": [
+    {
+      "id": "pib-4008a3eb9011",
+      "source": "PIB",
+      "headline": "भारत की राष्ट्रपति राउरकेला में बीजू पटनायक प्रौद्योगिकी विश्वविद्यालय के दीक्षांत समारोह में शामिल हुईं",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356811",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-76561887feee",
+      "source": "PIB",
+      "headline": "खान मंत्रालय ने जम्मू और कश्मीर में चूना पत्थर ब्लॉक नीलामी का तीसरा चरण शुरू किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356810",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-3bd335b72824",
+      "source": "PIB",
+      "headline": "सीएक्यूएम के चेयरपर्सन ने सुवास संचालन समिति की बैठक की अध्यक्षता की; दिल्ली-एनसीआर में वायु गुणवत्ता सुधारने के लिए वैज्ञानिक ज्ञान को जमीनी स्तर पर प्रभावी कार्रवाई में बदलने...",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356801",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-5b63a3ef7136",
+      "source": "PIB",
+      "headline": "अटल पेंशन योजना ने 10 करोड़ से अधिक कुल नामांकन के साथ एक ऐतिहासिक मील का पत्थर हासिल किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356779",
+      "published_date": null,
+      "is_scheme_related": true
+    },
+    {
+      "id": "pib-750dc0001f04",
+      "source": "PIB",
+      "headline": "मणिपुर के कामजोंग जिले में उग्रवादी हमले में सात लोगों की मौत और दो अन्य के घायल होने की खबर पर राष्ट्रीय मानवाधिकार आयोग (एनएचआरसी), भारत ने स्वतः संज्ञान लिया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356757",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-a319583e5ff8",
+      "source": "PIB",
+      "headline": "केंद्रीय मंत्री श्री मनोहर लाल ने प्रधानमंत्री आवास योजना–शहरी पर संसदीय परामर्शदात्री समिति की बैठक की अध्यक्षता की",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356780",
+      "published_date": null,
+      "is_scheme_related": true
+    },
+    {
+      "id": "pib-5ddb3666dd05",
+      "source": "PIB",
+      "headline": "लोक सभा अध्यक्ष ने श्री के. आर. मलकानी की स्मृति में स्मारक डाक टिकट जारी किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356695",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-94e6a87938fd",
+      "source": "PIB",
+      "headline": "एनआईएफटीईएम-कुंडली और बीकाजी फूड्स ने खाद्य प्रसंस्करण क्षेत्र में कौशल विकास एवं रोजगार के अवसरों को बढ़ावा देने के लिए साझेदारी की",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356775",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-d2352260cd87",
+      "source": "PIB",
+      "headline": "प्रधानमंत्री श्री नरेन्द्र मोदी द्वारा शुरू किए गए ‘अटल इनोवेशन मिशन’ ने देश की स्कूली शिक्षा प्रणाली को एक नई दिशा दी है; ‘अटल टिंकरिंग लैब्स’ ने बच्चों में नवाचार की ललक को प्...",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356773",
+      "published_date": null,
+      "is_scheme_related": true
+    },
+    {
+      "id": "pib-603027e3febd",
+      "source": "PIB",
+      "headline": "संसद में राष्ट्रीय डोपिंग-रोधी (संशोधन) विधेयक 2026 पारित; डॉ. मनसुख मांडविया ने स्वच्छ खेलों के प्रति मोदी सरकार की प्रतिबद्धता दोहराई",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356747",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-6006bdd393ee",
+      "source": "PIB",
+      "headline": "वीबी-जी राम-जी के लिए अनिवार्य निधि",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356730",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-dd05d3fcff4f",
+      "source": "PIB",
+      "headline": "वीबी-जी राम जी का प्रभाव",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356729",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-934fcb1cce2b",
+      "source": "PIB",
+      "headline": "वीबी-जी राम जी के अंतर्गत संपर्क सड़कें",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356727",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-6940b0a1360c",
+      "source": "PIB",
+      "headline": "ग्रामीण अवसंरचना को सुदृढ़ करना",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356726",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-56fd95aec7f8",
+      "source": "PIB",
+      "headline": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने वरिष्ठ नागरिकों की देखभाल की बढ़ती मांग को पूरा करने के लिए बुजुर्गों की देखभाल वाली पारिस्थितिकी तंत्र को मजबूत किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356732",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-baa034780038",
+      "source": "PIB",
+      "headline": "वीबी-जी राम जी के अंतर्गत शामिल अतिरिक्त कार्य",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356723",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-b07e28921119",
+      "source": "PIB",
+      "headline": "राष्ट्रीय सरस मेला",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356722",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-cf4ad8d0f45d",
+      "source": "PIB",
+      "headline": "बुनकरों, कारीगरों और किसानों की आय में सुधार आर्थिक सशक्तिकरण की कुंजी: श्री गिरिराज सिंह",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356697",
+      "published_date": null,
+      "is_scheme_related": true
+    },
+    {
+      "id": "pib-7682219c0aab",
+      "source": "PIB",
+      "headline": "भारतीय व्यवसायों को बाजार तक पहुँच के अवसरों का लाभ उठाने में सहायता के लिए एफटीए उपयोग पुस्तिका का शुभारंभ",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356728",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-7e8de1710fad",
+      "source": "PIB",
+      "headline": "भारत में लगभग 50 करोड़ लोग गरीबी से बाहर आए; सड़क अवसंरचना से रोजगार, आर्थिक वृद्धि और समावेशी विकास को मिला बढ़ावा",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356760",
+      "published_date": null,
+      "is_scheme_related": false
+    }
+  ]
+}

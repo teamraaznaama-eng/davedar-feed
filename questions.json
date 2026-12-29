@@ -1,0 +1,610 @@
+{
+  "version": 1,
+  "updated_at_utc": "2026-12-27T00:00:00Z",
+  "notes": "Starter bilingual question bank for Davedar Mock Tests (GK, Maths, Reasoning, Computer & English). Add new unique IDs here — seen questions never repeat on users' phones.",
+  "items": [
+    {
+      "id": "gk-001", "subject": "gk",
+      "question_en": "How many states are currently in India?",
+      "question_hi": "वर्तमान में भारत में कितने राज्य हैं?",
+      "options_en": ["27", "28", "29", "30"],
+      "options_hi": ["27", "28", "29", "30"],
+      "correct_index": 1,
+      "explanation_en": "India has 28 states and 8 Union Territories.",
+      "explanation_hi": "भारत में 28 राज्य और 8 केंद्र शासित प्रदेश हैं।"
+    },
+    {
+      "id": "gk-002", "subject": "gk",
+      "question_en": "Which body conducts the Civil Services Examination (IAS/IPS)?",
+      "question_hi": "सिविल सेवा परीक्षा (IAS/IPS) कौन आयोजित करता है?",
+      "options_en": ["UPSC", "IBPS", "AICTE", "UGC"],
+      "options_hi": ["UPSC", "IBPS", "AICTE", "UGC"],
+      "correct_index": 0,
+      "explanation_en": "UPSC conducts the annual Civil Services Examination.",
+      "explanation_hi": "UPSC प्रतिवर्ष सिविल सेवा परीक्षा आयोजित करता है।"
+    },
+    {
+      "id": "gk-003", "subject": "gk",
+      "question_en": "Who is known as the Father of the Indian Constitution?",
+      "question_hi": "भारतीय संविधान का जनक किसे कहा जाता है?",
+      "options_en": ["Mahatma Gandhi", "Dr. B. R. Ambedkar", "Jawaharlal Nehru", "Sardar Patel"],
+      "options_hi": ["महात्मा गांधी", "डॉ. बी. आर. अम्बेडकर", "जवाहरलाल नेहरू", "सरदार पटेल"],
+      "correct_index": 1,
+      "explanation_en": "Dr. B. R. Ambedkar chaired the Drafting Committee of the Constitution.",
+      "explanation_hi": "डॉ. बी. आर. अम्बेडकर संविधान प्रारूप समिति के अध्यक्ष थे।"
+    },
+    {
+      "id": "gk-004", "subject": "gk",
+      "question_en": "How many Union Territories does India have?",
+      "question_hi": "भारत में कितने केंद्र शासित प्रदेश हैं?",
+      "options_en": ["6", "7", "8", "9"],
+      "options_hi": ["6", "7", "8", "9"],
+      "correct_index": 2,
+      "explanation_en": "There are 8 Union Territories in India.",
+      "explanation_hi": "भारत में 8 केंद्र शासित प्रदेश हैं।"
+    },
+    {
+      "id": "gk-005", "subject": "gk",
+      "question_en": "Which is the longest river flowing entirely within India?",
+      "question_hi": "भारत में बहने वाली सबसे लंबी नदी कौन सी है?",
+      "options_en": ["Ganga", "Yamuna", "Narmada", "Krishna"],
+      "options_hi": ["गंगा", "यमुना", "नर्मदा", "कृष्णा"],
+      "correct_index": 0,
+      "explanation_en": "The Ganga is ~2,525 km long, the longest river in India.",
+      "explanation_hi": "गंगा की लंबाई लगभग 2,525 किमी है।"
+    },
+    {
+      "id": "gk-006", "subject": "gk",
+      "question_en": "Which is the smallest state of India by area?",
+      "question_hi": "क्षेत्रफल के अनुसार भारत का सबसे छोटा राज्य कौन सा है?",
+      "options_en": ["Sikkim", "Tripura", "Manipur", "Goa"],
+      "options_hi": ["सिक्किम", "त्रिपुरा", "मणिपुर", "गोवा"],
+      "correct_index": 3,
+      "explanation_en": "Goa has the smallest land area among Indian states.",
+      "explanation_hi": "क्षेत्रफल की दृष्टि से गोवा भारत का सबसे छोटा राज्य है।"
+    },
+    {
+      "id": "gk-007", "subject": "gk",
+      "question_en": "What is the minimum age to vote in India?",
+      "question_hi": "भारत में मतदान की न्यूनतम आयु क्या है?",
+      "options_en": ["16 years", "18 years", "21 years", "25 years"],
+      "options_hi": ["16 वर्ष", "18 वर्ष", "21 वर्ष", "25 वर्ष"],
+      "correct_index": 1,
+      "explanation_en": "The 61st Amendment lowered the voting age from 21 to 18.",
+      "explanation_hi": "61वें संशोधन द्वारा मतदान की आयु 21 से घटाकर 18 वर्ष की गई।"
+    },
+    {
+      "id": "gk-008", "subject": "gk",
+      "question_en": "Which gas is most abundant in Earth's atmosphere?",
+      "question_hi": "पृथ्वी के वायुमंडल में सबसे अधिक कौन सी गैस है?",
+      "options_en": ["Nitrogen", "Oxygen", "Carbon Dioxide", "Argon"],
+      "options_hi": ["नाइट्रोजन", "ऑक्सीजन", "कार्बन डाइऑक्साइड", "आर्गन"],
+      "correct_index": 0,
+      "explanation_en": "Nitrogen makes up about 78% of Earth's atmosphere.",
+      "explanation_hi": "नाइट्रोजन वायुमंडल का लगभग 78% भाग है।"
+    },
+    {
+      "id": "gk-009", "subject": "gk",
+      "question_en": "Where is the headquarters of ISRO located?",
+      "question_hi": "ISRO का मुख्यालय कहाँ स्थित है?",
+      "options_en": ["Mumbai", "New Delhi", "Bengaluru", "Hyderabad"],
+      "options_hi": ["मुंबई", "नई दिल्ली", "बेंगलुरु", "हैदराबाद"],
+      "correct_index": 2,
+      "explanation_en": "ISRO is headquartered in Bengaluru, Karnataka.",
+      "explanation_hi": "ISRO का मुख्यालय बेंगलुरु (कर्नाटक) में है।"
+    },
+    {
+      "id": "gk-010", "subject": "gk",
+      "question_en": "What is the currency of Japan?",
+      "question_hi": "जापान की मुद्रा क्या है?",
+      "options_en": ["Won", "Yuan", "Ringgit", "Yen"],
+      "options_hi": ["वॉन", "युआन", "रिंगित", "येन"],
+      "correct_index": 3,
+      "explanation_en": "The Japanese Yen (JPY) is Japan's official currency.",
+      "explanation_hi": "येन (JPY) जापान की आधिकारिक मुद्रा है।"
+    },
+    {
+      "id": "gk-011", "subject": "gk",
+      "question_en": "Which Constitutional Article guarantees Right to Equality?",
+      "question_hi": "समानता का अधिकार संविधान के किस अनुच्छेद में है?",
+      "options_en": ["Article 14", "Article 21", "Article 32", "Article 51A"],
+      "options_hi": ["अनुच्छेद 14", "अनुच्छेद 21", "अनुच्छेद 32", "अनुच्छेद 51A"],
+      "correct_index": 0,
+      "explanation_en": "Article 14 guarantees equality before the law.",
+      "explanation_hi": "अनुच्छेद 14 कानून के समक्ष समानता की गारंटी देता है।"
+    },
+    {
+      "id": "gk-012", "subject": "gk",
+      "question_en": "National Science Day in India is celebrated on:",
+      "question_hi": "भारत में राष्ट्रीय विज्ञान दिवस कब मनाया जाता है?",
+      "options_en": ["15 January", "12 August", "28 February", "5 September"],
+      "options_hi": ["15 जनवरी", "12 अगस्त", "28 फ़रवरी", "5 सितंबर"],
+      "correct_index": 2,
+      "explanation_en": "28 February marks the discovery of the Raman Effect.",
+      "explanation_hi": "28 फ़रवरी रमन प्रभाव की खोज की स्मृति में मनाया जाता है।"
+    },
+    {
+      "id": "gk-013", "subject": "gk",
+      "question_en": "Which is India's central banking institution?",
+      "question_hi": "भारत का केंद्रीय बैंक कौन सा है?",
+      "options_en": ["SBI", "RBI", "NABARD", "PNB"],
+      "options_hi": ["SBI", "RBI", "NABARD", "PNB"],
+      "correct_index": 1,
+      "explanation_en": "Reserve Bank of India (RBI) was established in 1935.",
+      "explanation_hi": "भारतीय रिज़र्व बैंक (RBI) की स्थापना 1935 में हुई थी।"
+    },
+    {
+      "id": "gk-014", "subject": "gk",
+      "question_en": "Who wrote India's National Anthem 'Jana Gana Mana'?",
+      "question_hi": "भारत का राष्ट्रगान 'जन गण मन' किसने लिखा?",
+      "options_en": ["Bankim Chandra Chatterjee", "Rabindranath Tagore", "Sarojini Naidu", "Subramania Bharati"],
+      "options_hi": ["बंकिम चंद्र चटर्जी", "रवीन्द्रनाथ टैगोर", "सरोजिनी नायडू", "सुब्रमण्यम भारती"],
+      "correct_index": 1,
+      "explanation_en": "Rabindranath Tagore composed Jana Gana Mana.",
+      "explanation_hi": "रवीन्द्रनाथ टैगोर ने राष्ट्रगान की रचना की।"
+    },
+    {
+      "id": "gk-015", "subject": "gk",
+      "question_en": "Which planet is known as the Red Planet?",
+      "question_hi": "किस ग्रह को 'लाल ग्रह' कहा जाता है?",
+      "options_en": ["Venus", "Jupiter", "Mars", "Saturn"],
+      "options_hi": ["शुक्र", "बृहस्पति", "मंगल", "शनि"],
+      "correct_index": 2,
+      "explanation_en": "Iron oxide dust gives Mars its reddish color.",
+      "explanation_hi": "आयरन ऑक्साइड के कारण मंगल ग्रह लाल दिखाई देता है।"
+    },
+
+    {
+      "id": "maths-001", "subject": "maths",
+      "question_en": "What is 25% of 320?",
+      "question_hi": "320 का 25% कितना होगा?",
+      "options_en": ["64", "75", "80", "90"],
+      "options_hi": ["64", "75", "80", "90"],
+      "correct_index": 2,
+      "explanation_en": "25% is 1/4, and 320 / 4 = 80.",
+      "explanation_hi": "25% = 1/4, इसलिए 320 / 4 = 80।"
+    },
+    {
+      "id": "maths-002", "subject": "maths",
+      "question_en": "A shirt bought for ₹400 is sold for ₹500. What is the profit %?",
+      "question_hi": "₹400 में खरीदी गई शर्ट ₹500 में बेची गई। लाभ % क्या है?",
+      "options_en": ["20%", "25%", "15%", "30%"],
+      "options_hi": ["20%", "25%", "15%", "30%"],
+      "correct_index": 1,
+      "explanation_en": "Profit = 100. Profit % = (100/400) × 100 = 25%.",
+      "explanation_hi": "लाभ = 100। लाभ % = (100/400) × 100 = 25%।"
+    },
+    {
+      "id": "maths-003", "subject": "maths",
+      "question_en": "Find the average of 12, 18, 24, and 30.",
+      "question_hi": "12, 18, 24 और 30 का औसत क्या होगा?",
+      "options_en": ["20", "21", "22", "24"],
+      "options_hi": ["20", "21", "22", "24"],
+      "correct_index": 1,
+      "explanation_en": "Sum = 84. Average = 84 / 4 = 21.",
+      "explanation_hi": "योग = 84। औसत = 84 / 4 = 21।"
+    },
+    {
+      "id": "maths-004", "subject": "maths",
+      "question_en": "If a train covers 180 km in 3 hours, what is its speed?",
+      "question_hi": "यदि एक ट्रेन 3 घंटे में 180 किमी चलती है, तो उसकी गति क्या है?",
+      "options_en": ["50 km/h", "55 km/h", "60 km/h", "65 km/h"],
+      "options_hi": ["50 किमी/घंटा", "55 किमी/घंटा", "60 किमी/घंटा", "65 किमी/घंटा"],
+      "correct_index": 2,
+      "explanation_en": "Speed = Distance / Time = 180 / 3 = 60 km/h.",
+      "explanation_hi": "गति = दूरी / समय = 180 / 3 = 60 किमी/घंटा।"
+    },
+    {
+      "id": "maths-005", "subject": "maths",
+      "question_en": "Find Simple Interest on ₹2000 at 5% per annum for 2 years.",
+      "question_hi": "₹2000 पर 5% वार्षिक दर से 2 वर्ष का साधारण ब्याज ज्ञात करें।",
+      "options_en": ["₹150", "₹200", "₹250", "₹300"],
+      "options_hi": ["₹150", "₹200", "₹250", "₹300"],
+      "correct_index": 1,
+      "explanation_en": "SI = (P × R × T) / 100 = (2000 × 5 × 2) / 100 = ₹200.",
+      "explanation_hi": "SI = (2000 × 5 × 2) / 100 = ₹200।"
+    },
+    {
+      "id": "maths-006", "subject": "maths",
+      "question_en": "If x + 7 = 15, what is the value of 3x?",
+      "question_hi": "यदि x + 7 = 15, तो 3x का मान क्या होगा?",
+      "options_en": ["21", "24", "27", "30"],
+      "options_hi": ["21", "24", "27", "30"],
+      "correct_index": 1,
+      "explanation_en": "x = 8, so 3x = 24.",
+      "explanation_hi": "x = 8, इसलिए 3x = 24।"
+    },
+    {
+      "id": "maths-007", "subject": "maths",
+      "question_en": "A ratio of boys to girls is 3:2. If there are 30 students, how many girls?",
+      "question_hi": "लड़कों और लड़कियों का अनुपात 3:2 है। कुल 30 छात्रों में लड़कियाँ कितनी हैं?",
+      "options_en": ["10", "12", "15", "18"],
+      "options_hi": ["10", "12", "15", "18"],
+      "correct_index": 1,
+      "explanation_en": "Girls = (2 / 5) × 30 = 12.",
+      "explanation_hi": "लड़कियाँ = (2 / 5) × 30 = 12।"
+    },
+    {
+      "id": "maths-008", "subject": "maths",
+      "question_en": "What is the LCM of 12 and 18?",
+      "question_hi": "12 और 18 का ल.स. (LCM) क्या है?",
+      "options_en": ["24", "30", "36", "48"],
+      "options_hi": ["24", "30", "36", "48"],
+      "correct_index": 2,
+      "explanation_en": "Multiples of 18: 18, 36. 36 is divisible by 12.",
+      "explanation_hi": "12 और 18 दोनों से कटने वाली सबसे छोटी संख्या 36 है।"
+    },
+    {
+      "id": "maths-009", "subject": "maths",
+      "question_en": "What is the area of a rectangle with length 15 cm and width 8 cm?",
+      "question_hi": "15 सेमी लंबाई और 8 सेमी चौड़ाई वाले आयत का क्षेत्रफल क्या होगा?",
+      "options_en": ["46 cm²", "100 cm²", "120 cm²", "140 cm²"],
+      "options_hi": ["46 वर्ग सेमी", "100 वर्ग सेमी", "120 वर्ग सेमी", "140 वर्ग सेमी"],
+      "correct_index": 2,
+      "explanation_en": "Area = length × width = 15 × 8 = 120 cm².",
+      "explanation_hi": "क्षेत्रफल = लंबाई × चौड़ाई = 15 × 8 = 120 वर्ग सेमी।"
+    },
+    {
+      "id": "maths-010", "subject": "maths",
+      "question_en": "A can finish work in 6 days and B in 12 days. Together, how many days?",
+      "question_hi": "A किसी काम को 6 दिन में और B 12 दिन में करता है। दोनों मिलकर कितने दिन लेंगे?",
+      "options_en": ["3 days", "4 days", "5 days", "6 days"],
+      "options_hi": ["3 दिन", "4 दिन", "5 दिन", "6 दिन"],
+      "correct_index": 1,
+      "explanation_en": "1/6 + 1/12 = 3/12 = 1/4, so 4 days.",
+      "explanation_hi": "1/6 + 1/12 = 3/12 = 1/4, इसलिए 4 दिन।"
+    },
+    {
+      "id": "maths-011", "subject": "maths",
+      "question_en": "What is the square root of 196?",
+      "question_hi": "196 का वर्गमूल क्या है?",
+      "options_en": ["12", "13", "14", "16"],
+      "options_hi": ["12", "13", "14", "16"],
+      "correct_index": 2,
+      "explanation_en": "14 × 14 = 196.",
+      "explanation_hi": "14 × 14 = 196।"
+    },
+    {
+      "id": "maths-012", "subject": "maths",
+      "question_en": "What is the value of 15 × 12 − 30?",
+      "question_hi": "15 × 12 − 30 का मान क्या है?",
+      "options_en": ["140", "150", "160", "180"],
+      "options_hi": ["140", "150", "160", "180"],
+      "correct_index": 1,
+      "explanation_en": "15 × 12 = 180; 180 − 30 = 150.",
+      "explanation_hi": "15 × 12 = 180; 180 − 30 = 150।"
+    },
+    {
+      "id": "maths-013", "subject": "maths",
+      "question_en": "What is the sum of the interior angles of a triangle?",
+      "question_hi": "एक त्रिभुज के आंतरिक कोणों का योग कितना होता है?",
+      "options_en": ["90°", "180°", "270°", "360°"],
+      "options_hi": ["90°", "180°", "270°", "360°"],
+      "correct_index": 1,
+      "explanation_en": "The three angles of any triangle always add up to 180°.",
+      "explanation_hi": "किसी भी त्रिभुज के तीनों कोणों का योग सदैव 180° होता है।"
+    },
+    {
+      "id": "maths-014", "subject": "maths",
+      "question_en": "Convert 3/5 into a percentage.",
+      "question_hi": "3/5 को प्रतिशत में बदलें।",
+      "options_en": ["35%", "50%", "60%", "75%"],
+      "options_hi": ["35%", "50%", "60%", "75%"],
+      "correct_index": 2,
+      "explanation_en": "(3 / 5) × 100 = 60%.",
+      "explanation_hi": "(3 / 5) × 100 = 60%।"
+    },
+    {
+      "id": "maths-015", "subject": "maths",
+      "question_en": "Which is the smallest prime number?",
+      "question_hi": "सबसे छोटी अभाज्य संख्या कौन सी है?",
+      "options_en": ["0", "1", "2", "3"],
+      "options_hi": ["0", "1", "2", "3"],
+      "correct_index": 2,
+      "explanation_en": "2 is the smallest and only even prime number.",
+      "explanation_hi": "2 सबसे छोटी और एकमात्र सम अभाज्य संख्या है।"
+    },
+
+    {
+      "id": "reas-001", "subject": "reasoning",
+      "question_en": "Complete the series: 2, 4, 8, 16, ?",
+      "question_hi": "श्रृंखला पूरी करें: 2, 4, 8, 16, ?",
+      "options_en": ["24", "30", "32", "36"],
+      "options_hi": ["24", "30", "32", "36"],
+      "correct_index": 2,
+      "explanation_en": "Each number doubles: 16 × 2 = 32.",
+      "explanation_hi": "हर संख्या दोगुनी हो रही है: 16 × 2 = 32।"
+    },
+    {
+      "id": "reas-002", "subject": "reasoning",
+      "question_en": "Find the odd one out: Apple, Mango, Carrot, Banana",
+      "question_hi": "भिन्न शब्द चुनें: सेब, आम, गाजर, केला",
+      "options_en": ["Apple", "Mango", "Carrot", "Banana"],
+      "options_hi": ["सेब", "आम", "गाजर", "केला"],
+      "correct_index": 2,
+      "explanation_en": "Carrot is a vegetable; the others are fruits.",
+      "explanation_hi": "गाजर एक सब्ज़ी है, जबकि बाकी सभी फल हैं।"
+    },
+    {
+      "id": "reas-003", "subject": "reasoning",
+      "question_en": "If CAT is coded as DBU, how is DOG coded?",
+      "question_hi": "यदि CAT को DBU लिखा जाता है, तो DOG को क्या लिखा जाएगा?",
+      "options_en": ["EPH", "EPG", "DPH", "FOH"],
+      "options_hi": ["EPH", "EPG", "DPH", "FOH"],
+      "correct_index": 0,
+      "explanation_en": "Shift every letter +1: D→E, O→P, G→H.",
+      "explanation_hi": "हर अक्षर को +1 आगे बढ़ाएँ: D→E, O→P, G→H।"
+    },
+    {
+      "id": "reas-004", "subject": "reasoning",
+      "question_en": "Complete the series: 5, 10, 20, 35, ?",
+      "question_hi": "श्रृंखला पूरी करें: 5, 10, 20, 35, ?",
+      "options_en": ["50", "55", "60", "65"],
+      "options_hi": ["50", "55", "60", "65"],
+      "correct_index": 1,
+      "explanation_en": "Differences are +5, +10, +15, so next is +20 → 55.",
+      "explanation_hi": "अंतर +5, +10, +15 है, इसलिए अगला अंतर +20 → 55।"
+    },
+    {
+      "id": "reas-005", "subject": "reasoning",
+      "question_en": "If today is Monday, what day will it be after 10 days?",
+      "question_hi": "यदि आज सोमवार है, तो 10 दिन बाद कौन सा दिन होगा?",
+      "options_en": ["Wednesday", "Thursday", "Friday", "Saturday"],
+      "options_hi": ["बुधवार", "गुरुवार", "शुक्रवार", "शनिवार"],
+      "correct_index": 1,
+      "explanation_en": "10 mod 7 = 3. Monday + 3 days = Thursday.",
+      "explanation_hi": "10 को 7 से भाग देने पर शेष 3। सोमवार + 3 दिन = गुरुवार।"
+    },
+    {
+      "id": "reas-006", "subject": "reasoning",
+      "question_en": "Book : Pages :: Tree : ?",
+      "question_hi": "किताब : पन्ने :: पेड़ : ?",
+      "options_en": ["Fruit", "Leaves", "Forest", "Soil"],
+      "options_hi": ["फल", "पत्तियाँ", "जंगल", "मिट्टी"],
+      "correct_index": 1,
+      "explanation_en": "A book is made up of pages; a tree has leaves.",
+      "explanation_hi": "किताब में पन्ने होते हैं; पेड़ में पत्तियाँ होती हैं।"
+    },
+    {
+      "id": "reas-007", "subject": "reasoning",
+      "question_en": "A faces North, turns right, then turns right again. Which direction is A facing?",
+      "question_hi": "A उत्तर की ओर मुख किए है, दाएँ मुड़ता है, फिर दाएँ मुड़ता है। अब मुख किस दिशा में है?",
+      "options_en": ["North", "East", "South", "West"],
+      "options_hi": ["उत्तर", "पूर्व", "दक्षिण", "पश्चिम"],
+      "correct_index": 2,
+      "explanation_en": "North → East → South.",
+      "explanation_hi": "उत्तर → पूर्व → दक्षिण।"
+    },
+    {
+      "id": "reas-008", "subject": "reasoning",
+      "question_en": "Complete the letter series: A, C, E, G, ?",
+      "question_hi": "अक्षर श्रृंखला पूरी करें: A, C, E, G, ?",
+      "options_en": ["H", "I", "J", "K"],
+      "options_hi": ["H", "I", "J", "K"],
+      "correct_index": 1,
+      "explanation_en": "Skip one letter each time: G → (H) → I.",
+      "explanation_hi": "हर बार एक अक्षर छोड़ें: G → (H) → I।"
+    },
+    {
+      "id": "reas-009", "subject": "reasoning",
+      "question_en": "Pointing to a man, Ritu says 'He is my mother's only brother.' How is he related to Ritu?",
+      "question_hi": "एक व्यक्ति की ओर इशारा कर ऋतु बोली 'वह मेरी माँ के इकलौते भाई हैं।' उनका ऋतु से क्या संबंध है?",
+      "options_en": ["Maternal Uncle (Mama)", "Father", "Brother", "Cousin"],
+      "options_hi": ["मामा", "पिता", "भाई", "चचेरा भाई"],
+      "correct_index": 0,
+      "explanation_en": "Mother's brother is maternal uncle (Mama).",
+      "explanation_hi": "माँ के भाई मामा लगते हैं।"
+    },
+    {
+      "id": "reas-010", "subject": "reasoning",
+      "question_en": "Find the odd number: 9, 16, 25, 30",
+      "question_hi": "भिन्न संख्या चुनें: 9, 16, 25, 30",
+      "options_en": ["9", "16", "25", "30"],
+      "options_hi": ["9", "16", "25", "30"],
+      "correct_index": 3,
+      "explanation_en": "9, 16, and 25 are perfect squares; 30 is not.",
+      "explanation_hi": "9, 16 और 25 पूर्ण वर्ग हैं; 30 नहीं है।"
+    },
+    {
+      "id": "reas-011", "subject": "reasoning",
+      "question_en": "If 1 = A, 2 = B, ..., what is the sum of C + A + T?",
+      "question_hi": "यदि 1 = A, 2 = B, ..., तो C + A + T का योग क्या होगा?",
+      "options_en": ["22", "23", "24", "25"],
+      "options_hi": ["22", "23", "24", "25"],
+      "correct_index": 2,
+      "explanation_en": "C=3, A=1, T=20 → 3 + 1 + 20 = 24.",
+      "explanation_hi": "C=3, A=1, T=20 → 3 + 1 + 20 = 24।"
+    },
+    {
+      "id": "reas-012", "subject": "reasoning",
+      "question_en": "Complete the series: 1, 4, 9, 16, 25, ?",
+      "question_hi": "श्रृंखला पूरी करें: 1, 4, 9, 16, 25, ?",
+      "options_en": ["30", "32", "36", "49"],
+      "options_hi": ["30", "32", "36", "49"],
+      "correct_index": 2,
+      "explanation_en": "Squares of 1, 2, 3, 4, 5, so next is 6² = 36.",
+      "explanation_hi": "यह 1 से 6 तक के वर्ग हैं: 6² = 36।"
+    },
+    {
+      "id": "reas-013", "subject": "reasoning",
+      "question_en": "What is the angle between clock hands at 3:00?",
+      "question_hi": "घड़ी में 3:00 बजे दोनों सुइयों के बीच कितना कोण होता है?",
+      "options_en": ["60°", "75°", "90°", "120°"],
+      "options_hi": ["60°", "75°", "90°", "120°"],
+      "correct_index": 2,
+      "explanation_en": "3 hours × 30° per hour = 90°.",
+      "explanation_hi": "3 घंटे × 30° = 90°।"
+    },
+    {
+      "id": "reas-014", "subject": "reasoning",
+      "question_en": "Doctor : Hospital :: Teacher : ?",
+      "question_hi": "डॉक्टर : अस्पताल :: शिक्षक : ?",
+      "options_en": ["Book", "School", "Student", "Office"],
+      "options_hi": ["किताब", "स्कूल", "छात्र", "कार्यालय"],
+      "correct_index": 1,
+      "explanation_en": "A doctor works in a hospital; a teacher works in a school.",
+      "explanation_hi": "डॉक्टर अस्पताल में काम करते हैं; शिक्षक स्कूल में।"
+    },
+    {
+      "id": "reas-015", "subject": "reasoning",
+      "question_en": "In a row, Ravi is 5th from the left and 7th from the right. Total people in the row?",
+      "question_hi": "एक पंक्ति में रवि बाएँ से 5वें और दाएँ से 7वें स्थान पर है। पंक्ति में कुल कितने लोग हैं?",
+      "options_en": ["10", "11", "12", "13"],
+      "options_hi": ["10", "11", "12", "13"],
+      "correct_index": 1,
+      "explanation_en": "Total = 5 + 7 − 1 = 11.",
+      "explanation_hi": "कुल = 5 + 7 − 1 = 11।"
+    },
+
+    {
+      "id": "ec-001", "subject": "english_computer",
+      "question_en": "What does PDF stand for?",
+      "question_hi": "PDF का पूरा नाम क्या है?",
+      "options_en": ["Printed Data Form", "Personal Doc File", "Portable Document Format", "Public Data Folder"],
+      "options_hi": ["Printed Data Form", "Personal Doc File", "Portable Document Format", "Public Data Folder"],
+      "correct_index": 2,
+      "explanation_en": "PDF stands for Portable Document Format.",
+      "explanation_hi": "PDF का पूरा नाम Portable Document Format है।"
+    },
+    {
+      "id": "ec-002", "subject": "english_computer",
+      "question_en": "What does CPU stand for in a computer?",
+      "question_hi": "कंप्यूटर में CPU का पूरा नाम क्या है?",
+      "options_en": ["Central Program Utility", "Central Processing Unit", "Computer Personal Unit", "Control Panel Unit"],
+      "options_hi": ["Central Program Utility", "Central Processing Unit", "Computer Personal Unit", "Control Panel Unit"],
+      "correct_index": 1,
+      "explanation_en": "CPU is the Central Processing Unit, the brain of the computer.",
+      "explanation_hi": "CPU (Central Processing Unit) कंप्यूटर का मुख्य प्रोसेसर होता है।"
+    },
+    {
+      "id": "ec-003", "subject": "english_computer",
+      "question_en": "Which keyboard shortcut is used to copy selected text?",
+      "question_hi": "चुने हुए टेक्स्ट को कॉपी करने की शॉर्टकट कुंजी क्या है?",
+      "options_en": ["Ctrl + V", "Ctrl + X", "Ctrl + C", "Ctrl + Z"],
+      "options_hi": ["Ctrl + V", "Ctrl + X", "Ctrl + C", "Ctrl + Z"],
+      "correct_index": 2,
+      "explanation_en": "Ctrl + C copies; Ctrl + V pastes; Ctrl + Z undoes.",
+      "explanation_hi": "Ctrl + C से कॉपी और Ctrl + V से पेस्ट होता है।"
+    },
+    {
+      "id": "ec-004", "subject": "english_computer",
+      "question_en": "Which memory is volatile (clears when power turns off)?",
+      "question_hi": "कौन सी मेमोरी बिजली बंद होने पर मिट जाती है?",
+      "options_en": ["RAM", "ROM", "Hard Disk", "SSD"],
+      "options_hi": ["RAM", "ROM", "Hard Disk", "SSD"],
+      "correct_index": 0,
+      "explanation_en": "RAM is temporary working memory.",
+      "explanation_hi": "RAM अस्थायी मेमोरी है जो पावर ऑफ़ होने पर खाली हो जाती है।"
+    },
+    {
+      "id": "ec-005", "subject": "english_computer",
+      "question_en": "How many bits make 1 Byte?",
+      "question_hi": "1 बाइट में कितने बिट होते हैं?",
+      "options_en": ["4", "8", "16", "32"],
+      "options_hi": ["4", "8", "16", "32"],
+      "correct_index": 1,
+      "explanation_en": "1 Byte = 8 bits.",
+      "explanation_hi": "1 बाइट = 8 बिट।"
+    },
+    {
+      "id": "ec-006", "subject": "english_computer",
+      "question_en": "What does URL stand for?",
+      "question_hi": "URL का पूरा नाम क्या है?",
+      "options_en": ["Uniform Resource Locator", "Universal Read Link", "Unified Record List", "User Request Line"],
+      "options_hi": ["Uniform Resource Locator", "Universal Read Link", "Unified Record List", "User Request Line"],
+      "correct_index": 0,
+      "explanation_en": "URL is the web address (Uniform Resource Locator).",
+      "explanation_hi": "URL वेबसाइट का पता (Uniform Resource Locator) होता है।"
+    },
+    {
+      "id": "ec-007", "subject": "english_computer",
+      "question_en": "Choose the synonym of 'RAPID'.",
+      "question_hi": "'RAPID' का समानार्थी शब्द चुनें।",
+      "options_en": ["Slow", "Quick", "Weak", "Quiet"],
+      "options_hi": ["Slow", "Quick", "Weak", "Quiet"],
+      "correct_index": 1,
+      "explanation_en": "Rapid means fast or quick.",
+      "explanation_hi": "Rapid का अर्थ तेज़ (Quick) होता है।"
+    },
+    {
+      "id": "ec-008", "subject": "english_computer",
+      "question_en": "Choose the antonym of 'ANCIENT'.",
+      "question_hi": "'ANCIENT' का विलोम शब्द चुनें।",
+      "options_en": ["Old", "Historic", "Modern", "Early"],
+      "options_hi": ["Old", "Historic", "Modern", "Early"],
+      "correct_index": 2,
+      "explanation_en": "Ancient means very old; Modern is its opposite.",
+      "explanation_hi": "Ancient (प्राचीन) का विलोम Modern (आधुनिक) है।"
+    },
+    {
+      "id": "ec-009", "subject": "english_computer",
+      "question_en": "Fill in the blank: She ___ to school every day.",
+      "question_hi": "रिक्त स्थान भरें: She ___ to school every day.",
+      "options_en": ["go", "goes", "going", "gone"],
+      "options_hi": ["go", "goes", "going", "gone"],
+      "correct_index": 1,
+      "explanation_en": "Singular third-person present simple takes 'goes'.",
+      "explanation_hi": "एकवचन कर्ता 'She' के साथ 'goes' लगता है।"
+    },
+    {
+      "id": "ec-010", "subject": "english_computer",
+      "question_en": "Choose the correctly spelled word.",
+      "question_hi": "सही वर्तनी वाला शब्द चुनें।",
+      "options_en": ["Recieve", "Receive", "Receve", "Recive"],
+      "options_hi": ["Recieve", "Receive", "Receve", "Recive"],
+      "correct_index": 1,
+      "explanation_en": "Rule: 'i' before 'e' except after 'c' → Receive.",
+      "explanation_hi": "सही स्पेलिंग 'Receive' है।"
+    },
+    {
+      "id": "ec-011", "subject": "english_computer",
+      "question_en": "Which protocol makes websites encrypted and safer (padlock icon)?",
+      "question_hi": "कौन सा प्रोटोकॉल वेबसाइट को सुरक्षित और एन्क्रिप्टेड बनाता है?",
+      "options_en": ["HTTP", "FTP", "HTTPS", "SMTP"],
+      "options_hi": ["HTTP", "FTP", "HTTPS", "SMTP"],
+      "correct_index": 2,
+      "explanation_en": "HTTPS adds TLS encryption over HTTP.",
+      "explanation_hi": "HTTPS डेटा को सुरक्षित एन्क्रिप्शन देता है।"
+    },
+    {
+      "id": "ec-012", "subject": "english_computer",
+      "question_en": "1 Kilobyte (KB) equals how many Bytes in binary computing?",
+      "question_hi": "कंप्यूटर में 1 किलोबाइट (KB) कितने बाइट के बराबर होता है?",
+      "options_en": ["512", "1000", "1024", "2048"],
+      "options_hi": ["512", "1000", "1024", "2048"],
+      "correct_index": 2,
+      "explanation_en": "1 KiB = 1024 bytes (2^10).",
+      "explanation_hi": "1 KB = 1024 बाइट (बाइनरी में)।"
+    },
+    {
+      "id": "ec-013", "subject": "english_computer",
+      "question_en": "Which shortcut undoes the last action on a PC?",
+      "question_hi": "कंप्यूटर में पिछला कार्य वापस (Undo) करने की शॉर्टकट कुंजी क्या है?",
+      "options_en": ["Ctrl + Y", "Ctrl + Z", "Ctrl + A", "Ctrl + S"],
+      "options_hi": ["Ctrl + Y", "Ctrl + Z", "Ctrl + A", "Ctrl + S"],
+      "correct_index": 1,
+      "explanation_en": "Ctrl + Z performs Undo.",
+      "explanation_hi": "Ctrl + Z से Undo होता है।"
+    },
+    {
+      "id": "ec-014", "subject": "english_computer",
+      "question_en": "Find the plural of 'CHILD'.",
+      "question_hi": "'CHILD' का बहुवचन रूप क्या है?",
+      "options_en": ["Childs", "Children", "Childes", "Childrens"],
+      "options_hi": ["Childs", "Children", "Childes", "Childrens"],
+      "correct_index": 1,
+      "explanation_en": "'Children' is the irregular plural of 'child'.",
+      "explanation_hi": "'Child' का सही बहुवचन 'Children' है।"
+    },
+    {
+      "id": "ec-015", "subject": "english_computer",
+      "question_en": "Which of these is an input device?",
+      "question_hi": "इनमें से कौन सा एक इनपुट डिवाइस है?",
+      "options_en": ["Monitor", "Printer", "Keyboard", "Speaker"],
+      "options_hi": ["Monitor", "Printer", "Keyboard", "Speaker"],
+      "correct_index": 2,
+      "explanation_en": "Keyboard sends input into the computer; others are output devices.",
+      "explanation_hi": "Keyboard इनपुट डिवाइस है; बाकी आउटपुट डिवाइस हैं।"
+    }
+  ]
+}

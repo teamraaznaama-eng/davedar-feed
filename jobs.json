@@ -7,7 +7,7 @@
       "terms_note": "Free public display only with Adzuna attribution and unmodified outbound links."
     }
   },
-  "generated_at_utc": "2026-12-30T12:38:56Z",
+  "generated_at_utc": "2026-12-30T19:26:10Z",
   "total_items": 54,
   "expired_removed": 0,
   "sources": [
@@ -34,10 +34,29 @@
   ],
   "items": [
     {
-      "id": "adzuna-aac31c1a48d0",
+      "id": "adzuna-0b0dff1923cc",
       "source": "Adzuna",
-      "headline": "Investment Associate — Weekday AI (India)",
-      "official_url": "https://www.adzuna.in/details/6025510459?utm_medium=api&utm_source=b424f873",
+      "headline": "SAP IS-U consultant — Trigent Software Private Limited (India)",
+      "official_url": "https://www.adzuna.in/details/6025864794?utm_medium=api&utm_source=b424f873",
+      "published_date": "2026-12-31",
+      "expires_on": null,
+      "kind": "private_job",
+      "is_official_feed": false,
+      "min_age": null,
+      "max_age": null,
+      "age_cutoff_date": null,
+      "min_education": null,
+      "age_relaxation_obc": null,
+      "age_relaxation_sc": null,
+      "age_relaxation_st": null,
+      "age_relaxation_pwd": null,
+      "allowed_states": null
+    },
+    {
+      "id": "adzuna-9cc5095181fa",
+      "source": "Adzuna",
+      "headline": "Marketing Lead — Novo Nordisk (Bangalore, Karnataka)",
+      "official_url": "https://www.adzuna.in/details/6025845603?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -53,10 +72,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-4d7be331cacb",
+      "id": "adzuna-020ccba63076",
       "source": "Adzuna",
-      "headline": "Electrical Design Engineer — Petrotec Group (India)",
-      "official_url": "https://www.adzuna.in/details/6025510458?utm_medium=api&utm_source=b424f873",
+      "headline": "LMS Support Consultant- Ads Email- Vendor Onboarding - Kolkata — 2coms (Golconda, Hyderabad)",
+      "official_url": "https://www.adzuna.in/details/6025838582?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -72,10 +91,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-3a815d1b57ac",
+      "id": "adzuna-efdd4fd2b3b3",
       "source": "Adzuna",
-      "headline": "Pre-Sales & solution Consultant — Weekday AI (India)",
-      "official_url": "https://www.adzuna.in/details/6025510457?utm_medium=api&utm_source=b424f873",
+      "headline": "Senior Siemens Opcenter Process Consultant - Solution Architect — Shoubii Consulting (Hussainialam, Hyderabad)",
+      "official_url": "https://www.adzuna.in/details/6025838553?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -91,10 +110,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-1d74b7235fa7",
+      "id": "adzuna-f364891a6a0d",
       "source": "Adzuna",
-      "headline": "Senior Endpoint Management Engineer — SAP Fioneer (India)",
-      "official_url": "https://www.adzuna.in/details/6025510460?utm_medium=api&utm_source=b424f873",
+      "headline": "Hiring || Officer / Senior Officer – HR — 2coms (Sundergarh, Orissa)",
+      "official_url": "https://www.adzuna.in/details/6025838596?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -110,10 +129,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-9fa806bb6e52",
+      "id": "adzuna-76bb2b280d86",
       "source": "Adzuna",
-      "headline": "Oracle Implementation Lead - Liquidity Management — Unison Group (India)",
-      "official_url": "https://www.adzuna.in/details/6025510434?utm_medium=api&utm_source=b424f873",
+      "headline": "Salesforce Commerce Cloud (SFCC) Backend Developer — Vrinda International (India)",
+      "official_url": "https://www.adzuna.in/details/6025838535?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -129,10 +148,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-56dbba6f9cfd",
+      "id": "adzuna-297c821fc43d",
       "source": "Adzuna",
-      "headline": "Relationship Manager – Mutual Funds & Insurance Field Sales Surat — Swaraaj Consultancy (Surat, Gujarat)",
-      "official_url": "https://www.adzuna.in/details/6025509426?utm_medium=api&utm_source=b424f873",
+      "headline": "Require a Team Lead in Mumbai — TestHiring (Chembur, Mumbai)",
+      "official_url": "https://www.adzuna.in/details/6025838510?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -148,10 +167,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-c5e010d724d2",
+      "id": "adzuna-64fd5a430415",
       "source": "Adzuna",
-      "headline": "Senior Specialist - Monitoring and Evaluation, Ranchi — Ground Zero (Ranchi, Jharkhand)",
-      "official_url": "https://www.adzuna.in/details/6025436197?utm_medium=api&utm_source=b424f873",
+      "headline": "Senior Siemens Opcenter RD and L Consultant - Solution Architect — Shoubii Consulting (Bazargate, Mumbai)",
+      "official_url": "https://www.adzuna.in/details/6025838556?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -167,10 +186,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-3a13bc6993b4",
+      "id": "adzuna-7ad097571b09",
       "source": "Adzuna",
-      "headline": "SOC Analyst / Security Operations Engineer — Aqilea (India)",
-      "official_url": "https://www.adzuna.in/details/6025436198?utm_medium=api&utm_source=b424f873",
+      "headline": "Require a Senior Executive – B2B Sales in Mumbai — TestHiring (M A Marg, Mumbai)",
+      "official_url": "https://www.adzuna.in/details/6025838518?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -186,10 +205,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-e949b98872a2",
+      "id": "adzuna-e6e678e44415",
       "source": "Adzuna",
-      "headline": "Finance Associate, Gurugram — Ground Zero (India)",
-      "official_url": "https://www.adzuna.in/details/6025436193?utm_medium=api&utm_source=b424f873",
+      "headline": "PROS CPQ Consultant / Architect — Vrinda International (India)",
+      "official_url": "https://www.adzuna.in/details/6025838530?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -205,10 +224,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-bb88e4380fa2",
+      "id": "adzuna-c1506640e716",
       "source": "Adzuna",
-      "headline": "Recruiter — Lanco Group (Mumbai, Maharashtra)",
-      "official_url": "https://www.adzuna.in/details/6025436192?utm_medium=api&utm_source=b424f873",
+      "headline": "Senior Siemens Opcenter APS Consultant - Solution Architect — Shoubii Consulting (Bazargate, Mumbai)",
+      "official_url": "https://www.adzuna.in/details/6025838554?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -224,10 +243,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-ddbeb1a34bea",
+      "id": "adzuna-92c3596748c1",
       "source": "Adzuna",
-      "headline": "Cyber Security Consultant – Audit & Preparedness — JUARA IT SOLUTIONS (Chennai, Tamil Nadu)",
-      "official_url": "https://www.adzuna.in/details/6025436191?utm_medium=api&utm_source=b424f873",
+      "headline": "MES Solution Architect — Shoubii Consulting (Basavanagudi, Bangalore)",
+      "official_url": "https://www.adzuna.in/details/6025838605?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -243,10 +262,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-1d46405a0e57",
+      "id": "adzuna-fc462162eaea",
       "source": "Adzuna",
-      "headline": "AWS Platform and Reliability Engineer — Weekday AI (India)",
-      "official_url": "https://www.adzuna.in/details/6025263523?utm_medium=api&utm_source=b424f873",
+      "headline": "Area Sales Manager (ASM) Goa — Saburi Ply (Panaji, North Goa)",
+      "official_url": "https://www.adzuna.in/details/6025838602?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -262,10 +281,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-ef0933af8b39",
+      "id": "adzuna-260205475ed0",
       "source": "Adzuna",
-      "headline": "Clinical Quality Assurance Specialist — Weekday AI (India)",
-      "official_url": "https://www.adzuna.in/details/6025263529?utm_medium=api&utm_source=b424f873",
+      "headline": "Require an US Sales Specialist in Bangalore — TestHiring (Richmond Town, Bangalore)",
+      "official_url": "https://www.adzuna.in/details/6025838514?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -281,10 +300,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-89bb813d9823",
+      "id": "adzuna-9b57f5156fcf",
       "source": "Adzuna",
-      "headline": "Organizational Development Specialist — Weekday AI (India)",
-      "official_url": "https://www.adzuna.in/details/6025263528?utm_medium=api&utm_source=b424f873",
+      "headline": "Require a Team Lead – Performance Marketing in Bangalore — TestHiring (Chembur, Mumbai)",
+      "official_url": "https://www.adzuna.in/details/6025838516?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -300,10 +319,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-b092e675ad36",
+      "id": "adzuna-bd0a24bc9d32",
       "source": "Adzuna",
-      "headline": "Regional Sales Manager IT Hardware South — Weekday AI (India)",
-      "official_url": "https://www.adzuna.in/details/6025263524?utm_medium=api&utm_source=b424f873",
+      "headline": "Require a Team Lead – HRBP in Mumbai — TestHiring (M A Marg, Mumbai)",
+      "official_url": "https://www.adzuna.in/details/6025838522?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -319,10 +338,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-73d7a1222fda",
+      "id": "adzuna-bf4a1a100051",
       "source": "Adzuna",
-      "headline": "Implementation Lead - Liquidity Management — Unison Group (India)",
-      "official_url": "https://www.adzuna.in/details/6025263527?utm_medium=api&utm_source=b424f873",
+      "headline": "Team Member - PEC (Operations) — Heritage Food Limited (Saidabad, Hyderabad)",
+      "official_url": "https://www.adzuna.in/details/6025838604?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -338,10 +357,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-29f8f3627f81",
+      "id": "adzuna-b554feeaa6f5",
       "source": "Adzuna",
-      "headline": "Freelance Quality Inspector — QIMA (New Delhi, Delhi)",
-      "official_url": "https://www.adzuna.in/details/6025256608?utm_medium=api&utm_source=b424f873",
+      "headline": "Branch Manager - Pune — Saburi Ply (Yerwada, Pune)",
+      "official_url": "https://www.adzuna.in/details/6025838594?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -357,10 +376,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-e7599b2f807f",
+      "id": "adzuna-b1eb5b588668",
       "source": "Adzuna",
-      "headline": "Support Technician — preferable.ai (India)",
-      "official_url": "https://www.adzuna.in/details/6025238599?utm_medium=api&utm_source=b424f873",
+      "headline": "Sr. Manager - Accounts & Finance - Vertoz — Vertoz (Rabale, Thane)",
+      "official_url": "https://www.adzuna.in/details/6025836551?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -376,10 +395,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-410233798c41",
+      "id": "adzuna-f9bd2284e58c",
       "source": "Adzuna",
-      "headline": "Marketing Manager — Smart Work Consultants (Melur, Madurai)",
-      "official_url": "https://www.adzuna.in/details/6025238579?utm_medium=api&utm_source=b424f873",
+      "headline": "Presales Banking — 2coms (Yerwada, Pune)",
+      "official_url": "https://www.adzuna.in/details/6025836173?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -395,10 +414,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-783c3e621534",
+      "id": "adzuna-f8591ea401ba",
       "source": "Adzuna",
-      "headline": "Enablon -EHS and Sustainability - Support Consultant — Shoubii Consulting (Charni Road, Mumbai)",
-      "official_url": "https://www.adzuna.in/details/6025238593?utm_medium=api&utm_source=b424f873",
+      "headline": "Web Maintainer (Admin) — 2coms (Mini Sectt., Gurgaon)",
+      "official_url": "https://www.adzuna.in/details/6025836170?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -414,10 +433,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-88cdaec9f7c2",
+      "id": "adzuna-0c76cc097d77",
       "source": "Adzuna",
-      "headline": "AI-Powered B2B Lead Generation & Cold Email Automation Specialist — Business Financial Group (Kochi, Ernakulam)",
-      "official_url": "https://www.adzuna.in/details/6025237262?utm_medium=api&utm_source=b424f873",
+      "headline": "Fashion Designer ( Gurgaon) — Naukripay (Mini Sectt., Gurgaon)",
+      "official_url": "https://www.adzuna.in/details/6025836124?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -433,10 +452,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-f9fe00955e66",
+      "id": "adzuna-cb2946e1abb2",
       "source": "Adzuna",
-      "headline": "Delivery Boy — Happiest Resume (India)",
-      "official_url": "https://www.adzuna.in/details/6025235456?utm_medium=api&utm_source=b424f873",
+      "headline": "SAP BTP Integration Suite (CPI) Developer — GeekSoft Consulting (Richmond Town, Bangalore)",
+      "official_url": "https://www.adzuna.in/details/6025836130?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -452,10 +471,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-85b242981a4c",
+      "id": "adzuna-629982060e20",
       "source": "Adzuna",
-      "headline": "Sales Promotor — Happiest Resume (India)",
-      "official_url": "https://www.adzuna.in/details/6025235459?utm_medium=api&utm_source=b424f873",
+      "headline": "Salesforce OmniStudio Developer — GeekSoft Consulting (Bakshi Ka Talab, Lucknow)",
+      "official_url": "https://www.adzuna.in/details/6025835161?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -471,10 +490,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-6bc830b29287",
+      "id": "adzuna-757070ab398b",
       "source": "Adzuna",
-      "headline": "Field Executive — Happiest Resume (Raipur, Chhattisgarh)",
-      "official_url": "https://www.adzuna.in/details/6025235450?utm_medium=api&utm_source=b424f873",
+      "headline": "Salesforce Financial Services Cloud Developer — GeekSoft Consulting (Richmond Town, Bangalore)",
+      "official_url": "https://www.adzuna.in/details/6025835167?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -490,10 +509,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-592a3eeac4c6",
+      "id": "adzuna-e52f13aa82b9",
       "source": "Adzuna",
-      "headline": "Bike Rider — Happiest Resume (Begusarai, Bihar)",
-      "official_url": "https://www.adzuna.in/details/6025235442?utm_medium=api&utm_source=b424f873",
+      "headline": "Salesforce Health Cloud Developer — GeekSoft Consulting (Richmond Town, Bangalore)",
+      "official_url": "https://www.adzuna.in/details/6025835159?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -509,10 +528,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-cf937bb11afd",
+      "id": "adzuna-7f054834c1d0",
       "source": "Adzuna",
-      "headline": "HR Operation ( Executive ) — Happiest Resume (Mumbai, Maharashtra)",
-      "official_url": "https://www.adzuna.in/details/6025235444?utm_medium=api&utm_source=b424f873",
+      "headline": "Blue Yonder ESP Functional Consultant — GeekSoft Consulting (Richmond Town, Bangalore)",
+      "official_url": "https://www.adzuna.in/details/6025835153?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -528,10 +547,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-0842250331ee",
+      "id": "adzuna-15bc6309e638",
       "source": "Adzuna",
-      "headline": "Sales executive — Happiest Resume (Surat, Gujarat)",
-      "official_url": "https://www.adzuna.in/details/6025235441?utm_medium=api&utm_source=b424f873",
+      "headline": ".Net Developer — Fulcrum Digital (Coimbatore North, Coimbatore)",
+      "official_url": "https://www.adzuna.in/details/6025834885?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -547,10 +566,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-1354e31136b6",
+      "id": "adzuna-3929879de9a7",
       "source": "Adzuna",
-      "headline": "Drive Test Engineer — Happiest Resume (Delhi, India)",
-      "official_url": "https://www.adzuna.in/details/6025235449?utm_medium=api&utm_source=b424f873",
+      "headline": "Amazon Connect Consultant — GeekSoft Consulting (Richmond Town, Bangalore)",
+      "official_url": "https://www.adzuna.in/details/6025834903?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -566,10 +585,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-964dedd8e0e5",
+      "id": "adzuna-50f4685f852e",
       "source": "Adzuna",
-      "headline": "Field Sales Promoter — Happiest Resume (Kolkata, West Bengal)",
-      "official_url": "https://www.adzuna.in/details/6025235445?utm_medium=api&utm_source=b424f873",
+      "headline": "Hiring for Primary English teacher (1-5) in Tellapur Hyderabad — EducoHire (Shaikpet, Hyderabad)",
+      "official_url": "https://www.adzuna.in/details/6025834867?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -585,10 +604,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-4bc8c5558527",
+      "id": "adzuna-2e73adbe272b",
       "source": "Adzuna",
-      "headline": "Data Entry Operator — Happiest Resume (India)",
-      "official_url": "https://www.adzuna.in/details/6025235447?utm_medium=api&utm_source=b424f873",
+      "headline": "PGT PHYSICS FOR BILIKERE KARNATAKA LOCATION — EducoHire (Maddur, Mandya)",
+      "official_url": "https://www.adzuna.in/details/6025834878?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -604,10 +623,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-ec71997d6f86",
+      "id": "adzuna-29b03103b17f",
       "source": "Adzuna",
-      "headline": "Customer Growth Executive — Happiest Resume (Jamshedpur, East Singhbhum)",
-      "official_url": "https://www.adzuna.in/details/6025235452?utm_medium=api&utm_source=b424f873",
+      "headline": "PGT Mathematics Teacher — EducoHire (Shaikpet, Hyderabad)",
+      "official_url": "https://www.adzuna.in/details/6025834902?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -623,10 +642,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-44422949a754",
+      "id": "adzuna-9b8beefd8e95",
       "source": "Adzuna",
-      "headline": "Tender Manager — Happiest Resume (Gurgaon, Haryana)",
-      "official_url": "https://www.adzuna.in/details/6025235448?utm_medium=api&utm_source=b424f873",
+      "headline": "Mechanical Draftsman — Ultiwise Consult (Chennai, Tamil Nadu)",
+      "official_url": "https://www.adzuna.in/details/6025834876?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -642,10 +661,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-697028f2299e",
+      "id": "adzuna-a9ad5cd8212f",
       "source": "Adzuna",
-      "headline": "Sales Relationship Manager — Happiest Resume (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6025235451?utm_medium=api&utm_source=b424f873",
+      "headline": "Hiring for Maths Teacher middle grade (Cambridge) in Tellapur Hyderabad — EducoHire (Shaikpet, Hyderabad)",
+      "official_url": "https://www.adzuna.in/details/6025834865?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -661,10 +680,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-de5558a41889",
+      "id": "adzuna-6d5c69fea657",
       "source": "Adzuna",
-      "headline": "Delivery Boy — Happiest Resume (India)",
-      "official_url": "https://www.adzuna.in/details/6025235443?utm_medium=api&utm_source=b424f873",
+      "headline": "SR Executive - Accounts and Finance — Station Satcom (M A Marg, Mumbai)",
+      "official_url": "https://www.adzuna.in/details/6025834897?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -680,10 +699,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-be5577464e27",
+      "id": "adzuna-921922571c9b",
       "source": "Adzuna",
-      "headline": "HR Operations & Employee Manager — Happiest Resume (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6025235440?utm_medium=api&utm_source=b424f873",
+      "headline": "hiring for math teacher for sangrur punjab — EducoHire (Jagraon, Ludhiana)",
+      "official_url": "https://www.adzuna.in/details/6025834892?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -699,10 +718,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-eef596fa6f01",
+      "id": "adzuna-854b345535a2",
       "source": "Adzuna",
-      "headline": "Courier Delivery — Happiest Resume (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6025235434?utm_medium=api&utm_source=b424f873",
+      "headline": "PGT BIOLOGY FOR BILIKERE KARNATAKA LOCATION — EducoHire (Maddur, Mandya)",
+      "official_url": "https://www.adzuna.in/details/6025834877?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -718,10 +737,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-cf98951abe45",
+      "id": "adzuna-b1ed2a99b321",
       "source": "Adzuna",
-      "headline": "Bike Rider — Happiest Resume (India)",
-      "official_url": "https://www.adzuna.in/details/6025235432?utm_medium=api&utm_source=b424f873",
+      "headline": "Assistant Manager - Statutory Audit — Station Satcom (Andheri, Mumbai)",
+      "official_url": "https://www.adzuna.in/details/6025834893?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -737,10 +756,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-e0c765ac913c",
+      "id": "adzuna-d85b34acc1fa",
       "source": "Adzuna",
-      "headline": "Relationship Manager – Unsecured Business Loan (DSA Channel) — Happiest Resume (Kanpur Dehat, Uttar Pradesh)",
-      "official_url": "https://www.adzuna.in/details/6025235436?utm_medium=api&utm_source=b424f873",
+      "headline": "Sr. Engineer BIM for Site Utilities Roads — Indovance Private Limited (Yerwada, Pune)",
+      "official_url": "https://www.adzuna.in/details/6025834888?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",
@@ -756,29 +775,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-9e9d993a3024",
+      "id": "adzuna-ce901caf2519",
       "source": "Adzuna",
-      "headline": "Quality Executive — Happiest Resume (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6025235435?utm_medium=api&utm_source=b424f873",
-      "published_date": "2026-12-30",
-      "expires_on": null,
-      "kind": "private_job",
-      "is_official_feed": false,
-      "min_age": null,
-      "max_age": null,
-      "age_cutoff_date": null,
-      "min_education": null,
-      "age_relaxation_obc": null,
-      "age_relaxation_sc": null,
-      "age_relaxation_st": null,
-      "age_relaxation_pwd": null,
-      "allowed_states": null
-    },
-    {
-      "id": "adzuna-37f20bd9d229",
-      "source": "Adzuna",
-      "headline": "IVR Executive — Happiest Resume (Gurgaon, Haryana)",
-      "official_url": "https://www.adzuna.in/details/6025235334?utm_medium=api&utm_source=b424f873",
+      "headline": "Digital Marketing Intern — PinnacleQM (Motera, Ahmedabad)",
+      "official_url": "https://www.adzuna.in/details/6025834687?utm_medium=api&utm_source=b424f873",
       "published_date": "2026-12-30",
       "expires_on": null,
       "kind": "private_job",

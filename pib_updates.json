@@ -3,15 +3,39 @@
   "credit": "Press Information Bureau (PIB), Government of India",
   "source_url": "https://pib.gov.in/",
   "feed_url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-  "generated_at_utc": "2026-12-30T00:35:50Z",
+  "generated_at_utc": "2026-12-30T06:49:50Z",
   "total_items": 20,
   "scheme_items_count": 4,
   "items": [
+    {
+      "id": "pib-77adea715f2d",
+      "source": "PIB",
+      "headline": "कीटनाशक निर्माण प्रौद्योगिकी संस्थान ने कीटनाशकों के सुरक्षित और उचित उपयोग को बढ़ावा देने के लिए पलवल में किसान जागरूकता कार्यक्रम आयोजित किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356876",
+      "published_date": null,
+      "is_scheme_related": true
+    },
+    {
+      "id": "pib-eb6950e466e2",
+      "source": "PIB",
+      "headline": "भारतीय तटरक्षक बल के पोत ‘पराक्रम’ एवं ‘प्रशस्त’ का मुंबई स्थित एमडीएल में जलावतरण किया गया, जिससे स्वदेशी समुद्री क्षमताओं को और मजबूती मिलेगी",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356865",
+      "published_date": null,
+      "is_scheme_related": false
+    },
     {
       "id": "pib-4008a3eb9011",
       "source": "PIB",
       "headline": "भारत की राष्ट्रपति राउरकेला में बीजू पटनायक प्रौद्योगिकी विश्वविद्यालय के दीक्षांत समारोह में शामिल हुईं",
       "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356811",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-afcdce9dadfe",
+      "source": "PIB",
+      "headline": "रक्षा अनुसंधान एवं विकास संगठन ने पिनाका लॉन्ग रेंज गाइडेड रॉकेट के उन्नत संस्करण का सफलतापूर्वक उड़ान परीक्षण किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356860",
       "published_date": null,
       "is_scheme_related": false
     },
@@ -56,10 +80,26 @@
       "is_scheme_related": true
     },
     {
+      "id": "pib-7f01aa821003",
+      "source": "PIB",
+      "headline": "हमें ऐसा शिक्षण वातावरण तैयार करना चाहिए, जो जिज्ञासा और स्वतंत्र चिंतन को प्रोत्साहित करे : केंद्रीय शिक्षा मंत्री",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356870",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
       "id": "pib-5ddb3666dd05",
       "source": "PIB",
       "headline": "लोक सभा अध्यक्ष ने श्री के. आर. मलकानी की स्मृति में स्मारक डाक टिकट जारी किया",
       "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356695",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-04e65449bd0a",
+      "source": "PIB",
+      "headline": "विधानसभाओं के आम चुनाव 2027: भारत निर्वाचन आयोग (ईसीआई) ने पंजाब में आगामी विधानसभा चुनावों की तैयारियों की समीक्षा की",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356859",
       "published_date": null,
       "is_scheme_related": false
     },
@@ -124,46 +164,6 @@
       "source": "PIB",
       "headline": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने वरिष्ठ नागरिकों की देखभाल की बढ़ती मांग को पूरा करने के लिए बुजुर्गों की देखभाल वाली पारिस्थितिकी तंत्र को मजबूत किया",
       "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356732",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-baa034780038",
-      "source": "PIB",
-      "headline": "वीबी-जी राम जी के अंतर्गत शामिल अतिरिक्त कार्य",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356723",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-b07e28921119",
-      "source": "PIB",
-      "headline": "राष्ट्रीय सरस मेला",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356722",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-cf4ad8d0f45d",
-      "source": "PIB",
-      "headline": "बुनकरों, कारीगरों और किसानों की आय में सुधार आर्थिक सशक्तिकरण की कुंजी: श्री गिरिराज सिंह",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356697",
-      "published_date": null,
-      "is_scheme_related": true
-    },
-    {
-      "id": "pib-7682219c0aab",
-      "source": "PIB",
-      "headline": "भारतीय व्यवसायों को बाजार तक पहुँच के अवसरों का लाभ उठाने में सहायता के लिए एफटीए उपयोग पुस्तिका का शुभारंभ",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356728",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-7e8de1710fad",
-      "source": "PIB",
-      "headline": "भारत में लगभग 50 करोड़ लोग गरीबी से बाहर आए; सड़क अवसंरचना से रोजगार, आर्थिक वृद्धि और समावेशी विकास को मिला बढ़ावा",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356760",
       "published_date": null,
       "is_scheme_related": false
     }

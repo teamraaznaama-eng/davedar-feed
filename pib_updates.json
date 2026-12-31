@@ -3,10 +3,50 @@
   "credit": "Press Information Bureau (PIB), Government of India",
   "source_url": "https://pib.gov.in/",
   "feed_url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-  "generated_at_utc": "2026-12-31T00:35:10Z",
+  "generated_at_utc": "2026-12-31T06:51:27Z",
   "total_items": 20,
-  "scheme_items_count": 6,
+  "scheme_items_count": 7,
   "items": [
+    {
+      "id": "pib-d86d2cef9c79",
+      "source": "PIB",
+      "headline": "सीसीआई ने एपीआई होल्डिंग्स लिमिटेड द्वारा अकना मेडिकल प्राइवेट लिमिटेड में लाइटरॉक ग्रोथ फंड I एसए, एसआईसीएवी-आरएआईएफ की हिस्सेदारी के प्रस्तावित अधिग्रहण और इससे जुड़े लेन-देन...",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357523",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-98761b5cca7d",
+      "source": "PIB",
+      "headline": "सीसीआई ने एएसके इन्वेस्टमेंट मैनेजर्स लिमिटेड द्वारा सेजवन इन्वेस्टमेंट मैनेजर्स एलएलपी में कुछ हिस्सेदारी के अधिग्रहण और श्री समित वर्तक द्वारा एएसके आईएम में कुछ हिस्सेदारी के...",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357525",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-b8e5c4e9cf17",
+      "source": "PIB",
+      "headline": "सीसीआई ने एसटीपीएल ट्रेडिंग एंड सर्विसेज प्राइवेट लिमिटेड, होम क्रेडिट इंडिया फाइनेंस प्राइवेट लिमिटेड, टीवीएस हाउसिंग फाइनेंस प्राइवेट लिमिटेड और टीवीएस क्रेडिट सर्विसेज लिमिटे...",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357520",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-28d269279e41",
+      "source": "PIB",
+      "headline": "भारतीय सेना ने द्रास के मीनामार्ग में हिमस्खलन बचाव और राहत अभियान तेज किए",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357522",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-015b37c74cd3",
+      "source": "PIB",
+      "headline": "भारतीय वायुसेना ने कश्मीर और लद्दाख में मानवीय सहायता एवं आपदा राहत अभियान तेज किए, 195 नागरिकों को बचाया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357521",
+      "published_date": null,
+      "is_scheme_related": false
+    },
     {
       "id": "pib-cfdfee5874c1",
       "source": "PIB",
@@ -16,10 +56,26 @@
       "is_scheme_related": true
     },
     {
+      "id": "pib-1e7cca93009f",
+      "source": "PIB",
+      "headline": "पिछले तीन वित्त वर्षों के दौरान एससी छात्रों और अन्य छात्रों के लिए मैट्रिक-पूर्व और मैट्रिक-बाद छात्रवृत्ति योजनाओं के तहत 18,694 करोड़ रुपये से अधिक की राशि जारी की गई",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357518",
+      "published_date": null,
+      "is_scheme_related": true
+    },
+    {
       "id": "pib-6d6e5a0fc728",
       "source": "PIB",
       "headline": "एनबीए (एनबीए) ने अभिगम और लाभ-साझाकरण प्रणाली के तहत 6 करोड़ रुपये वितरित किए; संचयी वितरण 250.08 करोड़ रुपये तक पहुँचा",
       "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357440",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-eda4e9fcf30e",
+      "source": "PIB",
+      "headline": "वर्षांत समीक्षा 2026: पंचायती राज मंत्रालय",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357526",
       "published_date": null,
       "is_scheme_related": false
     },
@@ -38,6 +94,14 @@
       "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357439",
       "published_date": null,
       "is_scheme_related": false
+    },
+    {
+      "id": "pib-fb2a7bbde3b6",
+      "source": "PIB",
+      "headline": "केन्द्रीय मंत्री डॉ. वीरेंद्र कुमार 1 जनवरी, 2027 को पंजाब के लुधियाना में नमस्ते (NAMASTE) योजना के तहत पीपीई किट, आयुष्मान कार्ड और व्यावसायिक सुरक्षा प्रशिक्षण प्रमाणपत्र वित...",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357519",
+      "published_date": null,
+      "is_scheme_related": true
     },
     {
       "id": "pib-37a28eb941df",
@@ -100,70 +164,6 @@
       "source": "PIB",
       "headline": "संसदीय प्रश्न: शिक्षा का अधिकार अधिनियम, 2009 के अंतर्गत प्रवेश",
       "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357430",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-86a2ae6a7696",
-      "source": "PIB",
-      "headline": "संसदीय प्रश्न: स्कूली शिक्षा में ऑनलाइन बाल सुरक्षा एवं डिजिटल साक्षरता का एकीकरण",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357454",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-4f36ed36789f",
-      "source": "PIB",
-      "headline": "केंद्रीय मंत्री डॉ. वीरेंद्र कुमार, पीएम-अजय के तहत पटियाला की पंजाबी यूनिवर्सिटी में 100 सीटों वाले गर्ल्स हॉस्टल की आधारशिला रखेंगे।",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357449",
-      "published_date": null,
-      "is_scheme_related": true
-    },
-    {
-      "id": "pib-2ad851806c43",
-      "source": "PIB",
-      "headline": "विधि आयोग ने भारत में सजा नीति पर रिपोर्ट संख्या 290 प्रस्तुत की",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357385",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-85b60edbe06d",
-      "source": "PIB",
-      "headline": "सहकारिता मंत्रालय ने नई दिल्ली में ‘गरीबी उन्मूलन में सहकारिता मंत्रालय का योगदान’ विषय पर कार्यक्रम का आयोजन किया",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357246",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-73a00b5b6fb1",
-      "source": "PIB",
-      "headline": "कार्यालय प्रधान नियंत्रक संचार लेखा, दिल्ली में हिन्दी कार्यशाला का आयोजन",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357242",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-0f1cc78eae95",
-      "source": "PIB",
-      "headline": "सामाजिक न्याय एवं अधिकारिता मंत्रालय (MoSJE) ने वरिष्ठ नागरिक देखभाल, मादक पदार्थ मांग में कमी और आर्थिक सशक्तिकरण प्रयासों के माध्यम से कमज़ोर वर्गों के कल्याण को मज़बूत किया",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357318",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-2e07cb332ca1",
-      "source": "PIB",
-      "headline": "दिल्ली-एनसीआर में पुराने वाहनों की स्क्रैपिंग",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357389",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-9d7ed10cf75a",
-      "source": "PIB",
-      "headline": "एनएचएआई ने दिल्ली-आगरा राष्ट्रीय राजमार्ग-44 के बदरपुर टोल प्लाजा पर मल्टी-लेन फ्री फ्लो टोलिंग प्रणाली सफलतापूर्वक शुरू की",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357336",
       "published_date": null,
       "is_scheme_related": false
     }

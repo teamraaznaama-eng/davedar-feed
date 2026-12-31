@@ -3,15 +3,159 @@
   "credit": "Press Information Bureau (PIB), Government of India",
   "source_url": "https://pib.gov.in/",
   "feed_url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-  "generated_at_utc": "2026-12-31T06:51:27Z",
+  "generated_at_utc": "2026-12-31T12:42:21Z",
   "total_items": 20,
-  "scheme_items_count": 7,
+  "scheme_items_count": 4,
   "items": [
     {
-      "id": "pib-d86d2cef9c79",
+      "id": "pib-aed800acea8c",
       "source": "PIB",
-      "headline": "सीसीआई ने एपीआई होल्डिंग्स लिमिटेड द्वारा अकना मेडिकल प्राइवेट लिमिटेड में लाइटरॉक ग्रोथ फंड I एसए, एसआईसीएवी-आरएआईएफ की हिस्सेदारी के प्रस्तावित अधिग्रहण और इससे जुड़े लेन-देन...",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357523",
+      "headline": "कृषि और किसान कल्याण मंत्रालय के कृषि और किसान कल्याण विभाग की वर्षांत समीक्षा 2026",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357723",
+      "published_date": null,
+      "is_scheme_related": true
+    },
+    {
+      "id": "pib-0c42abafec5d",
+      "source": "PIB",
+      "headline": "सरकार ने एआई से जुड़े बदलावों को देखते हुए एआई शासन, रोज़गार सुरक्षा और श्रम बल की तैयारी को मज़बूत किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357750",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-abe78885b1b6",
+      "source": "PIB",
+      "headline": "सरकार, राष्ट्रीय क्वांटम मिशन के अंतर्गत भारत की क्वांटम कंप्यूटिंग क्षमताओं को गति दे रही है; मिशन के लिए 6,003.65 करोड़ रुपये का प्रावधान",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357773",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-ab7be4a3e0cd",
+      "source": "PIB",
+      "headline": "न्यायमूर्ति सतीश चंद्र शर्मा (सेवानिवृत्त) ने परिसीमन आयोग के अध्यक्ष का पदभार संभाला",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357738",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-11a4c44c9365",
+      "source": "PIB",
+      "headline": "केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने दिल्ली में प्रेस कॉन्फ्रेंस में ग्रामीण विकास मंत्रालय की ऐतिहासिक उपलब्धियों का लेखा-जोखा किया प्रस्तुत",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357656",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-bed2f20acc04",
+      "source": "PIB",
+      "headline": "प्रधानमंत्री ने जम्मू-कश्मीर के बांदीपोरा जिले में हिमस्खलन के कारण हुई जनहानि पर शोक व्यक्त किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357708",
+      "published_date": null,
+      "is_scheme_related": true
+    },
+    {
+      "id": "pib-f2f67e5913ef",
+      "source": "PIB",
+      "headline": "महाराष्ट्र के मुख्यमंत्री ने प्रधानमंत्री से मुलाकात की",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357707",
+      "published_date": null,
+      "is_scheme_related": true
+    },
+    {
+      "id": "pib-b6b55e4e363d",
+      "source": "PIB",
+      "headline": "प्रधानमंत्री ने किसी भी कार्य को आरंभ करने से पहले सुनियोजित योजना बनाने के महत्व को रेखांकित करने वाला संस्कृत सुभाषित साझा किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357704",
+      "published_date": null,
+      "is_scheme_related": true
+    },
+    {
+      "id": "pib-6cc0a2afe7a7",
+      "source": "PIB",
+      "headline": "प्रेस विज्ञप्ति",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357722",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-a78e0c441256",
+      "source": "PIB",
+      "headline": "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने पीजीआईएमईआर सैटेलाइट सेंटर, फिरोजपुर में ओपीडी सेवाओं का वर्चुअल उद्घाटन किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357699",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-bff078a4ce38",
+      "source": "PIB",
+      "headline": "रक्षा मंत्री ने गरीबी उन्मूलन, रोजगार के अवसरों के सृजन और सामाजिक-आर्थिक विकास को बढ़ावा देने में रक्षा मंत्रालय के योगदान का उल्लेख किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357660",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-cf56116a49c0",
+      "source": "PIB",
+      "headline": "सीएसआईआर-सीआरआरआई द्वारा उन्नत नेटवर्क सर्वेक्षण वाहन के माध्यम से दिल्ली में सड़कों की विस्तृत सूची तैयार करने और फुटपाथ की स्थिति का सर्वेक्षण जारी",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357611",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-af0fad966bc2",
+      "source": "PIB",
+      "headline": "केंद्रीय वित्त एवं कॉर्पोरेट कार्य मंत्री श्रीमती निर्मला सीतारमण ने आज नई दिल्ली में भारतीय सिविल लेखा सेवा (आईसीएएस) के पांच दशक पूरे होने के उपलक्ष्य में ‘माय स्टैम्प’जारी किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357621",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-7f66cd4f78b6",
+      "source": "PIB",
+      "headline": "सांख्यिकी एवं कार्यक्रम कार्यान्वयन मंत्रालय ने सी. आर. राव राष्ट्रीय सांख्यिकी पुरस्कार–2027 के लिए नामांकन आमंत्रित किए",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357631",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-d16e9315ffbc",
+      "source": "PIB",
+      "headline": "सहायता प्राप्त करने से दूसरों को सशक्त बनाने तक: गरिमा और आत्मनिर्भरता का सफर",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357622",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-ac5514582ef9",
+      "source": "PIB",
+      "headline": "केंद्रीय मंत्री श्री अश्विनी वैष्णव ने साइबर स्टॉकिंग और ऑनलाइन उत्पीड़न के विरुद्ध सुरक्षा उपायों को सुदृढ़ करने का आह्वान किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357597",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-663269176df3",
+      "source": "PIB",
+      "headline": "न्यायालयों को अंतिम विकल्प रखते हुए तीन-स्तरीय शिकायत निवारण प्रणाली का प्रस्ताव",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357612",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-e767cc103e4d",
+      "source": "PIB",
+      "headline": "ऑनलाइन सुरक्षा के मूलभूत सिद्धांतों में से एक है स्व-नियमन: श्री अश्विनी वैष्णव",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357596",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-bf675fb7deb0",
+      "source": "PIB",
+      "headline": "वर्ष 2029 तक नशा मुक्त भारत के लक्ष्य को लेकर केंद्रीय स्वास्थ्य मंत्री श्री जे.पी. नड्डा के निरंतर प्रयास : स्वास्थ्य मंत्रालय ने राज्यों/केंद्र शासित प्रदेशों को औषधि नियामक प...",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357576",
       "published_date": null,
       "is_scheme_related": false
     },
@@ -20,150 +164,6 @@
       "source": "PIB",
       "headline": "सीसीआई ने एएसके इन्वेस्टमेंट मैनेजर्स लिमिटेड द्वारा सेजवन इन्वेस्टमेंट मैनेजर्स एलएलपी में कुछ हिस्सेदारी के अधिग्रहण और श्री समित वर्तक द्वारा एएसके आईएम में कुछ हिस्सेदारी के...",
       "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357525",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-b8e5c4e9cf17",
-      "source": "PIB",
-      "headline": "सीसीआई ने एसटीपीएल ट्रेडिंग एंड सर्विसेज प्राइवेट लिमिटेड, होम क्रेडिट इंडिया फाइनेंस प्राइवेट लिमिटेड, टीवीएस हाउसिंग फाइनेंस प्राइवेट लिमिटेड और टीवीएस क्रेडिट सर्विसेज लिमिटे...",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357520",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-28d269279e41",
-      "source": "PIB",
-      "headline": "भारतीय सेना ने द्रास के मीनामार्ग में हिमस्खलन बचाव और राहत अभियान तेज किए",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357522",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-015b37c74cd3",
-      "source": "PIB",
-      "headline": "भारतीय वायुसेना ने कश्मीर और लद्दाख में मानवीय सहायता एवं आपदा राहत अभियान तेज किए, 195 नागरिकों को बचाया",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357521",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-cfdfee5874c1",
-      "source": "PIB",
-      "headline": "पुडुचेरी में भीख मांगने वाले लोगों के पुनर्वास के लिए स्माइल-भिक्षावृत्ति उप-योजना के तहत 90.65 लाख रुपए मंजूर और जारी किए गए",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357471",
-      "published_date": null,
-      "is_scheme_related": true
-    },
-    {
-      "id": "pib-1e7cca93009f",
-      "source": "PIB",
-      "headline": "पिछले तीन वित्त वर्षों के दौरान एससी छात्रों और अन्य छात्रों के लिए मैट्रिक-पूर्व और मैट्रिक-बाद छात्रवृत्ति योजनाओं के तहत 18,694 करोड़ रुपये से अधिक की राशि जारी की गई",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357518",
-      "published_date": null,
-      "is_scheme_related": true
-    },
-    {
-      "id": "pib-6d6e5a0fc728",
-      "source": "PIB",
-      "headline": "एनबीए (एनबीए) ने अभिगम और लाभ-साझाकरण प्रणाली के तहत 6 करोड़ रुपये वितरित किए; संचयी वितरण 250.08 करोड़ रुपये तक पहुँचा",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357440",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-eda4e9fcf30e",
-      "source": "PIB",
-      "headline": "वर्षांत समीक्षा 2026: पंचायती राज मंत्रालय",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357526",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-79d366824a54",
-      "source": "PIB",
-      "headline": "डाक विभाग - वर्षांत समीक्षा 2026",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357419",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-50f9cba5c9f1",
-      "source": "PIB",
-      "headline": "भारत सरकार और एडीबी ने पुडुचेरी में शहरी सेवा अदायगी को बेहतर बनाने के लिए 139.55 मिलियन डॉलर के ऋण समझौते पर हस्ताक्षर किए",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357439",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-fb2a7bbde3b6",
-      "source": "PIB",
-      "headline": "केन्द्रीय मंत्री डॉ. वीरेंद्र कुमार 1 जनवरी, 2027 को पंजाब के लुधियाना में नमस्ते (NAMASTE) योजना के तहत पीपीई किट, आयुष्मान कार्ड और व्यावसायिक सुरक्षा प्रशिक्षण प्रमाणपत्र वित...",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357519",
-      "published_date": null,
-      "is_scheme_related": true
-    },
-    {
-      "id": "pib-37a28eb941df",
-      "source": "PIB",
-      "headline": "चेन्नई में डीआरआई ने अवैध रूप से दूसरे कार्य के लिए भेजे जा रहे 146,000 किलोग्राम सब्सिडी वाले यूरिया को जब्त किया; श्रीलंका में अवैध निर्यात की कोशिश नाकाम",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357461",
-      "published_date": null,
-      "is_scheme_related": true
-    },
-    {
-      "id": "pib-ce20d4dd8c62",
-      "source": "PIB",
-      "headline": "संसदीय प्रश्न: शिक्षा में लैंगिक अंतर",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357401",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-c59ef30434a1",
-      "source": "PIB",
-      "headline": "संसद प्रश्न: छात्रों के लिए छात्रवृत्ति",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357429",
-      "published_date": null,
-      "is_scheme_related": true
-    },
-    {
-      "id": "pib-1b42d6df2b0f",
-      "source": "PIB",
-      "headline": "संसदीय प्रश्न : राष्ट्रीय साधन-सह-योग्यता छात्रवृत्ति के अंतर्गत निधियों का उपयोग",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357464",
-      "published_date": null,
-      "is_scheme_related": true
-    },
-    {
-      "id": "pib-918323554afd",
-      "source": "PIB",
-      "headline": "संसदीय प्रश्न: पीएम विद्यालक्ष्मी योजना के तहत शैक्षिक ऋण का वितरण",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357475",
-      "published_date": null,
-      "is_scheme_related": true
-    },
-    {
-      "id": "pib-4ff8a714ef7a",
-      "source": "PIB",
-      "headline": "संसद में प्रश्न: एकल शिक्षक वाले विद्यालय और शिक्षकों की कमी",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357388",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-c326f6534b15",
-      "source": "PIB",
-      "headline": "संसद प्रश्न: उच्च शिक्षा संस्थानों में उद्योग के अनुरूप पाठ्यक्रम",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357397",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-5d4563c5c85c",
-      "source": "PIB",
-      "headline": "संसदीय प्रश्न: शिक्षा का अधिकार अधिनियम, 2009 के अंतर्गत प्रवेश",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357430",
       "published_date": null,
       "is_scheme_related": false
     }

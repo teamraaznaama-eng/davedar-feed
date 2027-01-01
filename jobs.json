@@ -7,14 +7,14 @@
       "terms_note": "Free public display only with Adzuna attribution and unmodified outbound links."
     }
   },
-  "generated_at_utc": "2027-01-01T06:54:38Z",
-  "total_items": 54,
+  "generated_at_utc": "2027-01-01T12:40:19Z",
+  "total_items": 53,
   "expired_removed": 0,
   "sources": [
     {
       "source": "UPSC RSS",
       "ok": true,
-      "fetched_count": 2
+      "fetched_count": 1
     },
     {
       "source": "Manual Curated (SSC/IBPS/RRB)",
@@ -34,10 +34,10 @@
   ],
   "items": [
     {
-      "id": "adzuna-55990e034d97",
+      "id": "adzuna-6567dc2920b6",
       "source": "Adzuna",
-      "headline": "Embedded Control Firmware — SolarEdge (Immedihalli, Bangalore)",
-      "official_url": "https://www.adzuna.in/details/6027218866?utm_medium=api&utm_source=b424f873",
+      "headline": "Siebel CRM Administrator — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027828147?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -53,10 +53,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-9cb91c705cff",
+      "id": "adzuna-45cbe36e160e",
       "source": "Adzuna",
-      "headline": "SAP Invoicing Solution – Senior Consultant — Meta Resources Group (Hussainialam, Hyderabad)",
-      "official_url": "https://www.adzuna.in/details/6027184033?utm_medium=api&utm_source=b424f873",
+      "headline": "Technical Sourcing Manager — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027828144?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -72,10 +72,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-4cc757d94e65",
+      "id": "adzuna-c1e1bfd73d44",
       "source": "Adzuna",
-      "headline": "Require a Public Relations Officer (PRO) in Trivandrum, Kerala — TestHiring (Kannur, Kerala)",
-      "official_url": "https://www.adzuna.in/details/6027184040?utm_medium=api&utm_source=b424f873",
+      "headline": "GHL Developer — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027828143?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -91,10 +91,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-ce84f4c777ee",
+      "id": "adzuna-e5e4824bef15",
       "source": "Adzuna",
-      "headline": "Subject Expert - Physical Education (PYP) - Contractual Role needed in an Education Group — EducoHire (Mini Sectt., Gurgaon)",
-      "official_url": "https://www.adzuna.in/details/6027183951?utm_medium=api&utm_source=b424f873",
+      "headline": "Data Engineer — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027828146?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -110,10 +110,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-48819a125c92",
+      "id": "adzuna-708ab3c85964",
       "source": "Adzuna",
-      "headline": "Require a Dialysis Technician in Thrissur,kerala — TestHiring (Thalapilly, Thrissur)",
-      "official_url": "https://www.adzuna.in/details/6027183928?utm_medium=api&utm_source=b424f873",
+      "headline": "Sr. SEO Strategist — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027828140?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -129,10 +129,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-c2af3400985b",
+      "id": "adzuna-c6badffac7d6",
       "source": "Adzuna",
-      "headline": "Mechanical & Piping Design Engineer — Ultiwise Consult (Chennai, Tamil Nadu)",
-      "official_url": "https://www.adzuna.in/details/6027183514?utm_medium=api&utm_source=b424f873",
+      "headline": "Senior Backend Engineer — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027828145?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -148,10 +148,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-3e59bc921898",
+      "id": "adzuna-e1b068449e5e",
       "source": "Adzuna",
-      "headline": "Sales Executive — Make Your Own Perfume LLP (Coimbatore South, Coimbatore)",
-      "official_url": "https://www.adzuna.in/details/6027182550?utm_medium=api&utm_source=b424f873",
+      "headline": "Founder's Office Intern — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027828150?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -167,10 +167,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-739051086ffd",
+      "id": "adzuna-6c8f53e4b0a8",
       "source": "Adzuna",
-      "headline": "Sales Executive — Make Your Own Perfume LLP (Malad West, Mumbai)",
-      "official_url": "https://www.adzuna.in/details/6027182540?utm_medium=api&utm_source=b424f873",
+      "headline": "Sales Operations — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027828149?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -186,10 +186,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-8383bb122a27",
+      "id": "adzuna-e169845e0afe",
       "source": "Adzuna",
-      "headline": "AWS Devops SRE — Infosys Limited (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6027143261?utm_medium=api&utm_source=b424f873",
+      "headline": "Siebel Administrator — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027828148?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -205,10 +205,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-7eb3abae6eaa",
+      "id": "adzuna-28146f97a8b4",
       "source": "Adzuna",
-      "headline": "SAP BW/HANA Consultant (Mid Level) — Infosys Limited (Chennai, Tamil Nadu)",
-      "official_url": "https://www.adzuna.in/details/6027143275?utm_medium=api&utm_source=b424f873",
+      "headline": "Mobile Engineer — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027828142?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -224,10 +224,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-660f8775310d",
+      "id": "adzuna-2381ad0216e0",
       "source": "Adzuna",
-      "headline": "Commodity Trader — Character Sketches (Mumbai, Maharashtra)",
-      "official_url": "https://www.adzuna.in/details/6027143267?utm_medium=api&utm_source=b424f873",
+      "headline": "Senior Brand Manager (Client Servicing) — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027828141?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -243,10 +243,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-a525e632af32",
+      "id": "adzuna-db20410e7419",
       "source": "Adzuna",
-      "headline": "Field Sales Executive — Ellappan Aananthan (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6027143278?utm_medium=api&utm_source=b424f873",
+      "headline": "Medical Records Retrieval Specialist — OpsArmy (Bangalore, Karnataka)",
+      "official_url": "https://www.adzuna.in/details/6027730006?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -262,10 +262,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-67c8dc54b866",
+      "id": "adzuna-f59c8d139710",
       "source": "Adzuna",
-      "headline": "Regional Sales Manager – TARA — Talent Hired-the Job Store Private Limited (Mumbai, Maharashtra)",
-      "official_url": "https://www.adzuna.in/details/6027143292?utm_medium=api&utm_source=b424f873",
+      "headline": "Legal / Medical Records Retrieval Specialist — OpsArmy (Chennai, Tamil Nadu)",
+      "official_url": "https://www.adzuna.in/details/6027730001?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -281,10 +281,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-cd6b7c0c32d2",
+      "id": "adzuna-8a9586e232c3",
       "source": "Adzuna",
-      "headline": "Striim Administrator / Production Support Engineer — Creeno Solutions Private Limited (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6027143262?utm_medium=api&utm_source=b424f873",
+      "headline": "SENIOR SALES OPERATIONS & COMMERCIAL PARALEGAL — Duncan & Ross (Pune, Maharashtra)",
+      "official_url": "https://www.adzuna.in/details/6027729422?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -300,10 +300,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-e86e61546455",
+      "id": "adzuna-be6afb9b92bd",
       "source": "Adzuna",
-      "headline": "Sap Basis Consultant — Infosys Limited (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6027143276?utm_medium=api&utm_source=b424f873",
+      "headline": "Desk Journalist (Remote) — Unfilterstory (Shikohabad, Firozabad)",
+      "official_url": "https://www.adzuna.in/details/6027701618?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -319,10 +319,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-2c4d3364cf2b",
+      "id": "adzuna-caf9287b7332",
       "source": "Adzuna",
-      "headline": "Core Finance Expert — People Prime Worldwide Private Limited (Hyderabad, Telangana)",
-      "official_url": "https://www.adzuna.in/details/6027143291?utm_medium=api&utm_source=b424f873",
+      "headline": "Tally Accountant — TalentMark Academy Placement Department (Depalpur, Indore)",
+      "official_url": "https://www.adzuna.in/details/6027701616?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -338,10 +338,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-a31a41d643af",
+      "id": "adzuna-e27f429a39ee",
       "source": "Adzuna",
-      "headline": "Oracle Fusion Functional Consultant / QA Tester — Creeno Solutions Private Limited (Pune, Maharashtra)",
-      "official_url": "https://www.adzuna.in/details/6027143269?utm_medium=api&utm_source=b424f873",
+      "headline": "Academic Executive- Chennai — Arivu Educational Consultants (Coimbatore South, Coimbatore)",
+      "official_url": "https://www.adzuna.in/details/6027701567?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -357,10 +357,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-8bf037522fb1",
+      "id": "adzuna-7e3babb3e71f",
       "source": "Adzuna",
-      "headline": "AEP Developer — Creeno Solutions Private Limited (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6027143264?utm_medium=api&utm_source=b424f873",
+      "headline": "Fashion Designer ( Gurgaon) — Naukripay (Mini Sectt., Gurgaon)",
+      "official_url": "https://www.adzuna.in/details/6027701558?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -376,10 +376,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-717e0190f73a",
+      "id": "adzuna-21cef9b59ebc",
       "source": "Adzuna",
-      "headline": "SAP BODS Administrator Consultant — Infosys Limited (Pune, Maharashtra)",
-      "official_url": "https://www.adzuna.in/details/6027143259?utm_medium=api&utm_source=b424f873",
+      "headline": "Lead Full Stack Developer — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027581813?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -395,10 +395,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-1f533d91aaa5",
+      "id": "adzuna-8fb575688ccb",
       "source": "Adzuna",
-      "headline": "Regional Sales Manager-TARA — Talent Hired-the Job Store Private Limited (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6027143280?utm_medium=api&utm_source=b424f873",
+      "headline": "AI Engineer — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027581810?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -414,10 +414,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-576299dee26c",
+      "id": "adzuna-f127f11f811f",
       "source": "Adzuna",
-      "headline": "Solutions Specialist — Talent Hired-the Job Store Private Limited (Gurgaon, Haryana)",
-      "official_url": "https://www.adzuna.in/details/6027143286?utm_medium=api&utm_source=b424f873",
+      "headline": "Senior Product Manager — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027581803?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -433,10 +433,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-5f10b6e0b382",
+      "id": "adzuna-2bdc9cd356b2",
       "source": "Adzuna",
-      "headline": "Devops Support, AWS/GCP/AZURE, Kubernetes, SQL, Python, .Net — Infosys Limited (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6027143273?utm_medium=api&utm_source=b424f873",
+      "headline": "Content Marketing Associate — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027581815?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -452,10 +452,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-276a8293d666",
+      "id": "adzuna-1e0167931707",
       "source": "Adzuna",
-      "headline": "Regional Sales Manager – TARA — Talent Hired-the Job Store Private Limited (Ahmedabad, Gujarat)",
-      "official_url": "https://www.adzuna.in/details/6027143287?utm_medium=api&utm_source=b424f873",
+      "headline": "Forward Deployed Engineer — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027581805?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -471,10 +471,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-d4e5aeff6df5",
+      "id": "adzuna-7a38cb7d3b2a",
       "source": "Adzuna",
-      "headline": "Technology Architect Java Springboot — Artech Infosystems Private Limited (Pune, Maharashtra)",
-      "official_url": "https://www.adzuna.in/details/6027143293?utm_medium=api&utm_source=b424f873",
+      "headline": "Senior Product Manager — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027581802?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -490,10 +490,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-ed9336551ddd",
+      "id": "adzuna-891c9e09ca70",
       "source": "Adzuna",
-      "headline": "Robotics Expert — People Prime Worldwide (Hyderabad, Telangana)",
-      "official_url": "https://www.adzuna.in/details/6027143296?utm_medium=api&utm_source=b424f873",
+      "headline": "Senior Machine Learning Engineer — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027581807?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -509,10 +509,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-e2318e568e46",
+      "id": "adzuna-fc61b2158507",
       "source": "Adzuna",
-      "headline": "MES Techno-Functional Consultant — Creeno Solutions Private Limited (Pune, Maharashtra)",
-      "official_url": "https://www.adzuna.in/details/6027143277?utm_medium=api&utm_source=b424f873",
+      "headline": "Category Manager — Weekday AI (India)",
+      "official_url": "https://www.adzuna.in/details/6027581801?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -528,10 +528,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-9e8a55618f60",
+      "id": "adzuna-92d08f04d848",
       "source": "Adzuna",
-      "headline": "Sales Director – RPO (Industrial and Automation — Talent Hired-the Job Store Private Limited (Chennai, Tamil Nadu)",
-      "official_url": "https://www.adzuna.in/details/6027143279?utm_medium=api&utm_source=b424f873",
+      "headline": "Assistant Manager, Order Processing — Zscaler (Bangalore, Karnataka)",
+      "official_url": "https://www.adzuna.in/details/6027406973?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -547,10 +547,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-1089ca3feede",
+      "id": "adzuna-a295f92c5401",
       "source": "Adzuna",
-      "headline": "SAP TM Consultant — Infosys Limited (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6027143263?utm_medium=api&utm_source=b424f873",
+      "headline": "Senior Financial Representative, Order Processing — Zscaler (Bangalore, Karnataka)",
+      "official_url": "https://www.adzuna.in/details/6027406980?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -566,10 +566,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-3701c2c8a81a",
+      "id": "adzuna-44b7d904472b",
       "source": "Adzuna",
-      "headline": "SAC Planning and Reporting Consultant — Infosys Limited (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6027143294?utm_medium=api&utm_source=b424f873",
+      "headline": "Senior Coordinator, Document Controls — WSP USA (Bangalore, Karnataka)",
+      "official_url": "https://www.adzuna.in/details/6027406955?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -585,10 +585,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-bf0805f6715c",
+      "id": "adzuna-3729bac06f5b",
       "source": "Adzuna",
-      "headline": "Sales Director – RPO (Financial, Retail and Lifestyle, Strategic Accounts and Emerging Industries) — Talent Hired-the Job Store Private Limited (Mumbai, Maha...",
-      "official_url": "https://www.adzuna.in/details/6027143283?utm_medium=api&utm_source=b424f873",
+      "headline": "Account Executive — UPS (Kolkata, West Bengal)",
+      "official_url": "https://www.adzuna.in/details/6027406876?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -604,10 +604,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-7ccac39dd595",
+      "id": "adzuna-e0985744edf9",
       "source": "Adzuna",
-      "headline": "SAP BW/HANA Consultant — Infosys Limited (Chennai, Tamil Nadu)",
-      "official_url": "https://www.adzuna.in/details/6027143260?utm_medium=api&utm_source=b424f873",
+      "headline": "Manager Digital & Data Analytics — J&J Family of Companies (Bangalore, Karnataka)",
+      "official_url": "https://www.adzuna.in/details/6027406768?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -623,10 +623,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-0e884e38488d",
+      "id": "adzuna-69f4025252ba",
       "source": "Adzuna",
-      "headline": "Striim Admin — Creeno Solutions Private Limited (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6027143265?utm_medium=api&utm_source=b424f873",
+      "headline": "Delivery Manager — HSBC (Bangalore, Karnataka)",
+      "official_url": "https://www.adzuna.in/details/6027406740?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -642,10 +642,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-00d3ebd4a627",
+      "id": "adzuna-bf1b4910f1df",
       "source": "Adzuna",
-      "headline": "Derivative Traders — Character Sketches (Mumbai, Maharashtra)",
-      "official_url": "https://www.adzuna.in/details/6027143268?utm_medium=api&utm_source=b424f873",
+      "headline": "TECHNICAL SPECIALIST - Front End Developer — HSBC (Bangalore, Karnataka)",
+      "official_url": "https://www.adzuna.in/details/6027406732?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -661,10 +661,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-d68613c72b6d",
+      "id": "adzuna-42688de5145c",
       "source": "Adzuna",
-      "headline": "SAP Data Migration Technical Consultant — Infosys Limited (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6027143258?utm_medium=api&utm_source=b424f873",
+      "headline": "Customer Journeys and Platforms Manager, IWPB GIFT city — HSBC (Gandhinagar, Gujarat)",
+      "official_url": "https://www.adzuna.in/details/6027406723?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -680,10 +680,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-596326da0c1c",
+      "id": "adzuna-cd8034bab360",
       "source": "Adzuna",
-      "headline": "Sales Director – RPO (Healthcare, Life Sciences, Education and Consumer Goods) — Talent Hired-the Job Store Private Limited (Pune, Maharashtra)",
-      "official_url": "https://www.adzuna.in/details/6027143284?utm_medium=api&utm_source=b424f873",
+      "headline": "Guest Service Associate - Food & Beverage — Marriott (Chennai, Tamil Nadu)",
+      "official_url": "https://www.adzuna.in/details/6027406672?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -699,10 +699,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-fa23acb93f20",
+      "id": "adzuna-0775f5612d2d",
       "source": "Adzuna",
-      "headline": "Oracle Fusion Functional Consultant (Testing) — Creeno Solutions Private Limited (Pune, Maharashtra)",
-      "official_url": "https://www.adzuna.in/details/6027143274?utm_medium=api&utm_source=b424f873",
+      "headline": "F&B Sales Executive — Marriott (Pune, Maharashtra)",
+      "official_url": "https://www.adzuna.in/details/6027406678?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -718,10 +718,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-86f437ccfcd0",
+      "id": "adzuna-ecafb45d64f5",
       "source": "Adzuna",
-      "headline": "MES Techno-Functional Consultant — Creeno Solutions Private Limited (Pune, Maharashtra)",
-      "official_url": "https://www.adzuna.in/details/6027143290?utm_medium=api&utm_source=b424f873",
+      "headline": "Commis I - JW Marriott Bengaluru Prestige Golfshire Resort & Spa — Marriott (Bangalore, Karnataka)",
+      "official_url": "https://www.adzuna.in/details/6027406691?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -737,10 +737,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-cbc01f0f35ca",
+      "id": "adzuna-37dd9f8cde2f",
       "source": "Adzuna",
-      "headline": "Java Reactjs — Infosys Limited (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6027143257?utm_medium=api&utm_source=b424f873",
+      "headline": "Assistant Housekeeping Manager — Marriott (Mumbai, Maharashtra)",
+      "official_url": "https://www.adzuna.in/details/6027406641?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -756,10 +756,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-c4fb56040c7f",
+      "id": "adzuna-b45697d1f745",
       "source": "Adzuna",
-      "headline": "Sales Manager – Technology, Digital & GCCs / Professional Services — Talent Hired-the Job Store Private Limited (Bangalore, Karnataka)",
-      "official_url": "https://www.adzuna.in/details/6027143288?utm_medium=api&utm_source=b424f873",
+      "headline": "Kitchen Stewarding Manager — Marriott (Kochi, Ernakulam)",
+      "official_url": "https://www.adzuna.in/details/6027406656?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -775,10 +775,10 @@
       "allowed_states": null
     },
     {
-      "id": "adzuna-6e3e8121d951",
+      "id": "adzuna-a6bc5390e071",
       "source": "Adzuna",
-      "headline": "Sales Director – RPO (Industrial and Automation) — Talent Hired-the Job Store Private Limited (Mumbai, Maharashtra)",
-      "official_url": "https://www.adzuna.in/details/6027143281?utm_medium=api&utm_source=b424f873",
+      "headline": "Loss Prevention Associate — Marriott (Chennai, Tamil Nadu)",
+      "official_url": "https://www.adzuna.in/details/6027406623?utm_medium=api&utm_source=b424f873",
       "published_date": "2027-01-01",
       "expires_on": null,
       "kind": "private_job",
@@ -799,25 +799,6 @@
       "headline": "Advertisement No. 16 - 2026",
       "official_url": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf",
       "published_date": "2026-12-24",
-      "expires_on": null,
-      "kind": "government_job",
-      "is_official_feed": true,
-      "min_age": null,
-      "max_age": null,
-      "age_cutoff_date": null,
-      "min_education": null,
-      "age_relaxation_obc": null,
-      "age_relaxation_sc": null,
-      "age_relaxation_st": null,
-      "age_relaxation_pwd": null,
-      "allowed_states": null
-    },
-    {
-      "id": "upsc-69bddd0f010e",
-      "source": "UPSC",
-      "headline": "Advertisement No. 15 - 2026",
-      "official_url": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf",
-      "published_date": "2026-12-11",
       "expires_on": null,
       "kind": "government_job",
       "is_official_feed": true,

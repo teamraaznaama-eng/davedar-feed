@@ -3,10 +3,18 @@
   "credit": "Press Information Bureau (PIB), Government of India",
   "source_url": "https://pib.gov.in/",
   "feed_url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-  "generated_at_utc": "2027-01-01T00:37:46Z",
+  "generated_at_utc": "2027-01-01T06:54:40Z",
   "total_items": 20,
   "scheme_items_count": 3,
   "items": [
+    {
+      "id": "pib-6dce3c66080c",
+      "source": "PIB",
+      "headline": "वर्षांत समीक्षा – 2026",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358015",
+      "published_date": null,
+      "is_scheme_related": false
+    },
     {
       "id": "pib-e18eeed9e576",
       "source": "PIB",
@@ -56,6 +64,14 @@
       "is_scheme_related": false
     },
     {
+      "id": "pib-7abf424db18c",
+      "source": "PIB",
+      "headline": "प्रसार भारती के पीबी-शब्द ने भारत की विकास यात्रा को दिखाने के लिए देश भर में फोटोग्राफी कॉन्टेस्ट 'Republic@78' शुरू किया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357998",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
       "id": "pib-5e21105b4c26",
       "source": "PIB",
       "headline": "भारत की राष्ट्रपति की नव वर्ष की पूर्व संध्या पर शुभकामनाएं",
@@ -84,6 +100,22 @@
       "source": "PIB",
       "headline": "हरियाणा एलएसए में अक्टूबर 2026 के दौरान चरखी दादरी और भिवानी सहित आसपास के क्षेत्रों में मोबाइल नेटवर्क की गुणवत्ता का ट्राई ने आकलन किया",
       "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357843",
+      "published_date": null,
+      "is_scheme_related": false
+    },
+    {
+      "id": "pib-752462a1dc3b",
+      "source": "PIB",
+      "headline": "एनएचआरसी, भारत ने बठिंडा जेल, पंजाब में 32 किसानों को 11 दिनों तक अदालत में पेश किए बिना निवारक हिरासत में रखे जाने की कथित घटना का स्वतः संज्ञान लिया",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358020",
+      "published_date": null,
+      "is_scheme_related": true
+    },
+    {
+      "id": "pib-e730b0c308ec",
+      "source": "PIB",
+      "headline": "एनटीएच कोलकाता में घरेलू विद्युत उपकरण परीक्षण सुविधा का उद्घाटन",
+      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358041",
       "published_date": null,
       "is_scheme_related": false
     },
@@ -134,38 +166,6 @@
       "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357723",
       "published_date": null,
       "is_scheme_related": true
-    },
-    {
-      "id": "pib-f5b4e4ea7500",
-      "source": "PIB",
-      "headline": "नवंबर 2026 (वित्त वर्ष 2026-27) तक भारत सरकार के खातों की मासिक समीक्षा",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357832",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-9ba6f6f57d27",
-      "source": "PIB",
-      "headline": "सरकार ने डीप टेक स्टार्टअप इकोसिस्टम को मजबूत किया",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357836",
-      "published_date": null,
-      "is_scheme_related": false
-    },
-    {
-      "id": "pib-c02995c3bebf",
-      "source": "PIB",
-      "headline": "पिछले एक दशक में पीएलआई योजनाओं की बदौलत इलेक्ट्रॉनिक्स उत्पादन में 7 गुना और निर्यात में 11 गुना की वृद्धि हुई है",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357845",
-      "published_date": null,
-      "is_scheme_related": true
-    },
-    {
-      "id": "pib-0c42abafec5d",
-      "source": "PIB",
-      "headline": "सरकार ने एआई से जुड़े बदलावों को देखते हुए एआई शासन, रोज़गार सुरक्षा और श्रम बल की तैयारी को मज़बूत किया",
-      "official_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357750",
-      "published_date": null,
-      "is_scheme_related": false
     }
   ]
 }
